@@ -7,7 +7,7 @@
 
 ## Operations
 
-* [Mirror e repository yum](Mirror+e+repository+yum)
+* [YUM-repositories-and-mirrors](YUM-repositories-and-mirrors)
 * [GitHub repo maintainer howto](GitHub-repo-maintainer-howto)
 
 ## Development docs
