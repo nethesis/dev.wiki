@@ -1,4 +1,4 @@
-# Mirror
+# Mirrors
 
 RPM publication on YUM repositories is organized into 2 phases:
 
