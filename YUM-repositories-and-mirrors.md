@@ -103,22 +103,3 @@ More info available at [packages.nethesis.it](https://github.com/nethesis/ansibl
 **R.** Se spostato (manualmente) in nethesis-updates durante il lunedì, l'aggiornamento sarà disponibile a partire da martedì notte in modo progressivo fino a venerdì notte, secondo il calendario settimanale.
 
 
-# Processo di rilascio
-
-Il processo di rilascio vale per **tutti** i progetti.
-
-Golden rules:
-
-- NON si rilascia nulla senza documentazione
-- Quando si rilasciano minor release di un software, non si possono eliminare feature
-
-**Leggere** il manuale dello sviluppatore: http://docs.nethserver.org/projects/nethserver-devel/en/latest/ (particolare attenzione al capitolo sul processo).
-Se qualcosa non è presente nel manuale, chiedere a Davide P, Filippo o Giacomo.
-
-Quando i pacchetti sono stati verificati e la documentazione è pronta:
-
-- lo sviluppatore scrive le release notes ed invia una mail a tecnici@nethesis.it (opzionale)
-- l'incaricato della newsletter si occupa di preparare la newsletter
-- i pacchetti vengono rilasciati insieme alla newsletter, nel frattempo restano su testing o su upgrades
-- il responsabile del progetto ha il compito di revisionare la documentazione per i rivenditori
-- bugfix e release minori sono esclusi da questo processo 
