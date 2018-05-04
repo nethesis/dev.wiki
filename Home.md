@@ -1,4 +1,4 @@
-## Development
+## Guide lines
 
 * [Reporting bugs and tracking new features (Enterprise vs Community)](Reporting-bugs-and-tracking-new-features)
 * [Organizzazione lavoro](Organizzazione+Lavoro)
