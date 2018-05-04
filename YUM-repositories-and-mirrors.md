@@ -15,7 +15,7 @@ Access to master mirrors is strictly regulated. See:
 - https://github.com/nethesis/ansible-nethinfra
 - https://github.com/nethesis/ansible-nethinfra/blob/master/docs/pkg.md
 
-## Community repositories
+# Community repositories
 
 RPMs are published to `packages.nethserver.org` and are instantly accessible to anyone.
 
@@ -25,7 +25,7 @@ How to create a mirror: http://community.nethserver.org/t/how-to-create-your-own
 
 HTTP access: http://packages.nethserver.org/nethserver/
 
-## Enterprise repositories
+# Enterprise repositories
 
 RPMs are published to `packages.nethesis.it` and are directly accessible only from Nethesis (see below).
 The public mirror is synced overnight, once a day
@@ -33,7 +33,7 @@ The public mirror is synced overnight, once a day
 HTTP access: http://packages.nethesis.it/nethserver/enterprise/
 
 
-### Access to Enterprise master mirror
+## Access to Enterprise master mirror
 
 Enterprise repositories are directly accessible only to Nethesis network without using server registration key.
 
@@ -78,7 +78,7 @@ EOF
 
 More info available at [packages.nethesis.it](https://github.com/nethesis/ansible-nethinfra/blob/master/docs/pkg.md#automated-enterprise-repositories-maintenance-schedule).
 
-## FAQ
+# FAQ
 
 **Q.** If a developer releases a packages inside `nethserver-testing`, when the package will be available to users?
 **A.** Immediately from *packages.nethserver.org*, by enabling `nethserver-testing` repository in the machine.
