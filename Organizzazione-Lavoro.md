@@ -1,53 +1,39 @@
-## Introduzione
+## Introduction
 
-Il reparto sviluppo organizza il lavoro utilizzando una versione leggermente allegerita di SCRUM.
-Tutti i membri devono conoscere come funziona questo metodo di lavoro (daily, planning e review), pertanto sono tenuti a leggere la guida ufficiale: http://www.scrumguides.org/scrum-guide.html
+The development team uses a kanban-like process, inspired by SCRUM.
+All members should know the main points, see the [official guide](http://www.scrumguides.org/scrum-guide.html).
 
+## Goals
 
-## Obiettivi
+Using a well-know process should help into:
 
-L'utilizzo di questa metodologia è volta a raggiungere i seguenti obiettivi:
+* reduce external interference (like support request)
 
-* ridurre le interferenze esterne
+* promote group work to increase the performance. See [From storming to performing](http://changingminds.org/explanations/groups/form_storm_norm_perform.htm)
 
-* promovere il lavoro di gruppo, teso a migliorare le performance dei team (passare dallo storming al performing http://changingminds.org/explanations/groups/form_storm_norm_perform.htm)
+* respect release dates
 
-* rispettare le date di rilascio
-
-* istituire una cadenza periodica dello sviluppo dei prodotti con possibilità di feedback, per migliorare il coordinamento globale e la pianficazione delle attività
+* create periodic release for products to gather feedback for new releases and better activity pianification
 
 ## Sprint
 
-* Ogni sprint dura due settimane lavorative (esclusi i venerdì, 8 giorni in totale)
+* Every sprint lasts for 2 work weeks (8 days)
 
-* Il venerdì è considerato giorno libero, in cui lo sviluppatore può smaltire la propria lista delle cose da fare, coordinarsi con l'assistenza per sviluppare personalizzazioni, altri lavori straordinari o fare ricerca. Se un'attività non può essere svolta nell'arco di una giornata, è necessario inserire l'attività in uno sprint ad-hoc
+* On Friday, the sprint can be paused and the developer can pick items from his own todo list, schedule activities with the support team, develop customization or even research on new topics.
+ If customization activity can't be fit in a single day, the development must be part of a dedicated sprint.
 
-* Ogni mattina dalle 9.20 alle 9.30 è fissato il daily scrum: i componenti del team devono arrivarci preparati e in orario, eventuali impedimenti/lavori esterni allo sprint assegnati devono essere riportati
+* Every day, the team should meet for a "daily scrum": team members should already know what info need to be shared with other team members
 
-* Il lunedì di inizio sprint, il PO (Product Owner) deve essere disponibile dalle 9 alle 11 per il planning
+* When a new sprint starts, the PO (Product Owner) should be available for the planning (about 2 hrs)
 
-* Per quanto possibile, i team restano fissi di tre (o quattro) persone, tutti i membri che compongono il team devono partecipare attivamente
+* Team composition should be stable to 3 or 4 people. Every member must be active
 
-* Il venerdì di fine sprint, è fissata la sprint review alla riunione plenaria, è cura del team preparare la presentazione con demo
+* The last Friday of the sprint, the team will present the work to the global meeting 
 
-* Il venerdì di fine sprint il team dedica circa 1 ora alla retrospective
+## Scheduling
 
-## Pianificazione
+* The PO must keep the backlog up to date
 
-* E' compito dei PO tenere ordinato il backlog
+* The team should review the backlog with the PO to evaluate the development effort
 
-* I team assegnano periodicamente, possibilmente alla fine di ogni sprint, i punti alle US (User Story) dei progetti
-
-* La successione degli sprint deve essere pianificata preventivamente con largo anticipo e non modificata, salvo eventuali eventi eccezionali
-
-## Processo di sviluppo
-
-Il processo di sviluppo è lo stesso per i prodotti closed interni a Nethesis e per quelli open. L'unica differenza sostanziale è il bug tracker.
-
-* Bug tracker interno: https://code.nethesis.it/Nethesis/dev/issues
-* Bug tracker pubblico: https://github.com/NethServer/dev/issues
-
-Il processo è descritto in questi due link:
-
-* http://docs.nethserver.org/projects/nethserver-devel/en/v7/development_process.html
-* https://guides.github.com/introduction/flow/
+* Sprints are scheduling ahead and the scheduling time shouldn't be changed
