@@ -1,42 +1,41 @@
-# Mirror 
-La pubblicazione degli rpm sui repository yum avviene in due fase:
+# Mirror
 
-1. il pacchetto viene pubblicato sul master mirror
-2. ad intervalli regolari, i mirorr vengono sincronizzati con i master mirror
+RPM publication on YUM repositories is organized into 2 phases:
 
-Esistono due master mirror:
+1. the package is uploaded to the master mirror
+2. at regular intervals, the mirrors are synced with master mirrors
 
-- **packages.nethserver.org**: master mirror community
-- **packages.nethesis.it**: master mirror enterprise
+There are 2 master mirrors:
 
-L'accesso ad entrambi i master mirror è strettamente regolato.
-Si veda:
+- **packages.nethserver.org**: Community master mirror
+- **packages.nethesis.it**: Enterprise master mirror
+
+Access to master mirrors is strictly regulated. See:
 
 - https://github.com/nethesis/ansible-nethinfra
 - https://github.com/nethesis/ansible-nethinfra/blob/master/docs/pkg.md
 
-## Repository community
+## Community repositories
 
-Gli RPM vengono pubblicati su packages.nethserver.org e sono subito accessibili da chiunque.
-Solitamente i mirror sono completamente sincronizzati nel giro di 12 ore.
+RPMs are published to `packages.nethserver.org` and are instantly accessible to anyone.
 
-*Eccezione*: il repository nethserver-testing è sempre accedibile dal master mirror quindi non è necessario attendere che i mirror siano sincronizzati.
+As *exception*, the `nethserver-testing` is not mirrored.
 
-Come creare un mirror community: http://community.nethserver.org/t/how-to-create-your-own-nethserver-mirror/344
+How to create a mirror: http://community.nethserver.org/t/how-to-create-your-own-nethserver-mirror/344
 
-Accesso HTTP: http://packages.nethserver.org/nethserver/
+HTTP access: http://packages.nethserver.org/nethserver/
 
-## Repository enterprise
+## Enterprise repositories
 
-Gli RPM vengono pubblicati su packages.nethesis.it e sono accessibili solo da Nethesis (vedi sotto).
-Il mirror pubblico viene sincronizzato una volta al giorno, di notte
+RPMs are published to `packages.nethesis.it` and are directly accessible only from Nethesis (see below).
+The public mirror is synced overnight, once a day
 
-Accesso HTTP: http://packages.nethesis.it/nethserver/enterprise/
+HTTP access: http://packages.nethesis.it/nethserver/enterprise/
 
 
-### Accesso master mirror enterprise
+### Access to Enterprise master mirror
 
-Configurazione repository enterprise accedibili **solo** dalla rete di Nethesis senza la necessità di registrare il server.
+Enterprise repositories are directly accessible only to Nethesis network without using server registration key.
 
 ```
 cat > /etc/yum.repos.d/neth_install.repo << EOF
@@ -68,7 +67,7 @@ http_caching=none
 EOF
 ```
 
-## Calendario settimanale aggiornamenti automatici
+## Calendar of weekly automatic updates
 
 | tier | day | coverage |
 |---|---|---|
@@ -77,7 +76,7 @@ EOF
 | t2 | Thu | 30% |
 | t3 | Fri | 50% |
 
-Per maggiori dettagli vedere la documentazione di [packages.nethesis.it](https://github.com/nethesis/ansible-nethinfra/blob/master/docs/pkg.md#automated-enterprise-repositories-maintenance-schedule).
+More info available at [packages.nethesis.it](https://github.com/nethesis/ansible-nethinfra/blob/master/docs/pkg.md#automated-enterprise-repositories-maintenance-schedule).
 
 ## FAQ
 
