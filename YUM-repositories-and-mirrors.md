@@ -80,15 +80,14 @@ More info available at [packages.nethesis.it](https://github.com/nethesis/ansibl
 
 ## FAQ
 
-**A.** Se uno sviluppatore pubblica un pacchetto su nethserver-testing (community) quando è disponibile per il cliente?
-
-**R.** Subito direttamente da *packages.nethserver.org*, abilitando esplicitamente il repository nethserver-testing.
+**Q.** If a developer releases a packages inside `nethserver-testing`, when the package will be available to users?
+**A.** Immediately from *packages.nethserver.org*, by enabling `nethserver-testing` repository in the machine.
 
 -----
 
-**A.**  Se uno sviluppatore pubblica un pacchetto su nethserver-updates (community) quando è disponibile per il cliente?
+**Q.**  If a developer releases a packages inside `nethserver-updates` (community), when the package will be available to users?
 
-**R.** Subito dai mirror community, abilitando esplicitamente il repository nethserver-updates; altrimenti dalla settimana successiva, secondo il calendario settimanale.
+**A.**  Immediately from community mirror, by enabling `nethserver-updates` repository in the machine; otherwise since the next week, accordingly to above automatic calendar
 
 -----
 
