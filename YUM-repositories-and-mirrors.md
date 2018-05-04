@@ -91,14 +91,13 @@ More info available at [packages.nethesis.it](https://github.com/nethesis/ansibl
 
 -----
 
-**A.**  Se uno sviluppatore pubblica un pacchetto su un repository enterprise (testing, updates, upgrades)  quando è disponibile per il cliente **come aggiornamento manuale**?
+**Q.**  If a developer releases a packages inside inside an Enterprise repository (testing, updates, upgrades),  when the package will be available to users as **manual update**?
 
-**R.** Il giorno dopo, da *update.nethesis.it*.
+**A.** The next day, from `update.nethesis.it`
 
 -----
 
-**A.**  Se uno sviluppatore pubblica un aggiornamento su nethesis-upgrades, quando sarà disponibile **come aggiornamento automatico** per il cliente?
+**Q.**  If a developer releases a packages inside inside `nethesis-upgrades`, when the package will be available to users as **automatic update**?
 
-**R.** Se spostato (manualmente) in nethesis-updates durante il lunedì, l'aggiornamento sarà disponibile a partire da martedì notte in modo progressivo fino a venerdì notte, secondo il calendario settimanale.
-
+**A.** If explicitly copied inside `nethesis-updates` during Mondays, the update will be progressively available from Tuesday night. On Friday, all machines will be up to date.
 
