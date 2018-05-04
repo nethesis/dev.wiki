@@ -2,13 +2,13 @@
 
 * [Reporting bugs and tracking new features (Enterprise vs Community)](Reporting-bugs-and-tracking-new-features)
 * [Organizzazione lavoro](Organizzazione+Lavoro)
-* [Release-process](Release-process)
+* [Release process](Release-process)
 * [New comers tutorial](New-comers-tutorial)
 * [Junior developer profile](Junior-developer-profile)
 
 ## Operations
 
-* [YUM-repositories-and-mirrors](YUM-repositories-and-mirrors)
+* [YUM repositories and mirrors](YUM-repositories-and-mirrors)
 * [GitHub repo maintainer howto](GitHub-repo-maintainer-howto)
 
 ## Development docs
