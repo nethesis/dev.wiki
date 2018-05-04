@@ -19,7 +19,7 @@ Access to master mirrors is strictly regulated. See:
 
 RPMs are published to `packages.nethserver.org` and are instantly accessible to anyone.
 
-As *exception*, the `nethserver-testing` is not mirrored.
+As *exception*, `nethserver-testing` repository is not mirrored.
 
 How to create a mirror: http://community.nethserver.org/t/how-to-create-your-own-nethserver-mirror/344
 
