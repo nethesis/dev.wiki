@@ -1,5 +1,5 @@
 - [ ] queues: there is a sporadic bug. In some occasion queues disappears from the user that belong to the queues. In the server the log file /etc/nethcti/ast_objects.json contains the right configuration, for example extension 209 belong to queue 401, but the user francesco associated with 209 does not see the queue in the cti client. Probably some logout event from the queue remove the agent and then it does not receive the next event of login. The problem must be investigated to try to find a method to reproduce it. It can be very useful to have a console into the server to inspect the data at runtime and to have some sort of event history.
-- [ ] speeddial: refresh speed dial list when delete its contact from phonebook search: 1. search a speed dial contact 2. delete it 3. it remains into the list
+- [ ] speeddial: refresh speed dial list when delete its contact from phonebook search: 1. search a speed dial contact 2. delete it 3. it remains into the list [5395](https://github.com/nethesis/dev/issues/5395)
 - [ ] speeddial: tooltip is sometimes cut (massi reports this during transfer of a call)
 - [ ] speeddial: change to remove speed dial from the speed dial list
 - [ ] speeddial: change to add a speed dial from the operator panel
