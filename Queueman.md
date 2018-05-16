@@ -17,11 +17,12 @@ Realtime tab functionality:
 
 Summary tab functionality:
 
-- agent status, answered calls, missed calls, calls lenght (min, max, average, total), last login, last logut, time from last call, logon, pause time, pause/logon time, employment
+- agent status, answered calls, missed calls, calls lenght (min, max, average, total), last login, last logut, time from last call, logon, pause time, pause/logon time, employment.
 
 Home functionality:
 
 - warning for too many calls waiting in a queue
 - warning for too many busy agent
 - warning for waiting times too high
-- graphs to show call center data
+- graphs to show call center data (call distribution, call outcome, agent distribution)
+- top 10 agents with high employment
