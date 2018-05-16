@@ -1,0 +1,8 @@
+- transfer current call to own conference
+- add a user to own conference
+- login and logout from own conference
+- end own conference
+- mute a conference member
+- mute all conference members
+- logout a conference member
+-
