@@ -22,5 +22,4 @@
 - [ ] personal history: for each entry add the destination (group or queue or direct) (cri)
 - [ ] switchboard history: for each entry add the description of a destination. E.g. 402 (Support Queue)
 - [ ] history: improve performance, the search is slow (database indexes?) (cri)
-- [ ] speeddial: add possibility to remove speed dial from the speed dial list directly
 - [ ] speeddial: change to add a speed dial from the operator panel
