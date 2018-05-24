@@ -16,7 +16,7 @@
 - [ ] personal history: I do not see the calls that I receive as a group member (cri)
 - [ ] personal history: I do not see the company name (cri)
 - [ ] phonebook: if I choose company as grouping order clicking on a letter I expect that I will be shown a list of companies starting with the letter selected but the list shows companies with contacts initiated with the same letter.
-- [ ] history: add name for calls between extensions: if usual fields are empty, get clid column.
+- [ ] history: add name for calls between extensions: if usual fields are empty, get clid column. In this case the content is ""Cancello" <301>" -> take only the name between ".
 
 ## Improvements
 
