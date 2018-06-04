@@ -1,10 +1,12 @@
-Queueman
+# Queueman
+
 If possible Queuman will be insert into NethCTI.
+
 In the settings in the NethCTI client choose the queues to be displayed among those allowed by the administrator from the wizard.
+
 The queueman shows the data about ONLY of the current day.
 
-Queue tab functionality (one for every queues)
-
+## Queue tab functionality (one for every queues)
 
 - login/logout of every agents in all their queues also with a selection of multiple agents
 - paused/resume a single agent
@@ -13,7 +15,8 @@ Queue tab functionality (one for every queues)
 - Chat with agents
 - Spy and intrude in all agents calls
 
-show realtime queue status:
+### Show realtime queue status:
+
 - numbers of calls
 - waiting calls
 - connected calls
@@ -24,7 +27,8 @@ show realtime queue status:
 - free agents
 - busy agents for calls not in the queue
 
-Queue (Actual queues summary):
+### Queue (Actual queues summary):
+
 - number of entered calls
 - number of processed calls and percentage of
 - number of calls processed before service level and percentage of
@@ -37,10 +41,9 @@ Queue (Actual queues summary):
 - max average
 
 
-Realtime tab functionality:
+## Realtime tab functionality.
 
-
-Queue: the need is to have some graphics about the total data of
+### Queue: the need is to have some graphics about the total data of
 - Total calls
 - Waiting calls
 - Connected calls
@@ -52,7 +55,7 @@ Queue: the need is to have some graphics about the total data of
 
 Each graphic reports data about all queues.
 
-Agent:
+### Agent:
 - Status (login,logout, pause) for own queues 
 - extension status (registered, ringing, busy, unregistered)
 - time from last call for own queues 
@@ -61,9 +64,7 @@ Agent:
 - login/logout agent in all his queues also with a selection of multiple agents
 
 
-
-Summary tab functionality:
-
+## Summary tab functionality:
 
 - agent 
 - status, 
@@ -77,7 +78,7 @@ Summary tab functionality:
 - pause/logon time, 
 - employment.
 
-Queue the need is to have some graphics about the total data of:
+## Queue the need is to have some graphics about the total data of:
 - number of entered calls, 
 - number of processed calls and percentage of, 
 - number of calls processed before service level and percentage of, 
@@ -86,14 +87,14 @@ Queue the need is to have some graphics about the total data of:
 - number of invalid call and percentage of, waiting min, max, average, duration min, max average. 
 
 
-Lost Call tab
+## Lost Call tab
 - List of lost call with date, queue, caller name and number …. like CTI module
 - No recall function but notification of lost call to an agent chosen from a list.
 - The list shows the agents of the queue where the call has been lost.
 
 
 
-Dashboard tab:
+## Dashboard tab:
 
 The scope of the dashboard tab is:
 To have a place to see all the current alarms.
