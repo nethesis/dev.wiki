@@ -1,4 +1,4 @@
-- [ ] cti groups: once a user has been removed, he remains into the groups where he was added. Step to reproduce: 1. create & configure a user 2. add it to a group 3. remove it disabling from the extensions page 4. the user reamins visible into the groups from the cti
+- [ ] CTI GROUPS: once a user has been removed, he remains into the groups where he was added. Step to reproduce: 1. create & configure a user 2. add it to a group 3. remove it disabling from the extensions page 4. the user reamins visible into the groups from the cti
 - [ ] i18n: add spanish translation
 - [x] devices page: groups select goes down the footer (add padding-bottom to wizard-pf-contents)
 - [ ] change menu voice from settings to password (or add here some other settings )From [Projetc Card](https://github.com/nethesis/dev/projects/1#card-6159134)
