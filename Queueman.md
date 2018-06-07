@@ -1,3 +1,17 @@
+## Table of Contents  
+1. [Queueman](#toc_1)  
+1. [Queue tab functionalities (one for each queues)](#toc_2)  
+1. [Realtime tab functionalities](#toc_3)  
+1. [Summary tab functionalities](#toc_4)  
+1. [Lost Call tab](#toc_5)  
+1. [Dashboard tab](#toc_6)  
+
+--- 
+
+
+
+<a name="toc_1"/>
+
 # Queueman
 
 QueueMan (QM) will be present into NethCTI as a **new tab** next to “operators”,”phonebook”, ...
@@ -8,6 +22,8 @@ The QM must be enabled per user by the admin using the specific permission insid
 
 The QM shows the data about **ONLY the current day.**
 
+
+<a name="toc_2"/>
 
 ## Queue tab functionalities (one for each queues)
 
@@ -40,6 +56,7 @@ The QM shows the data about **ONLY the current day.**
     - max average
 
 
+<a name="toc_3"/>
 
 ## Realtime tab functionalities
 
@@ -64,6 +81,7 @@ Each graphic reports data about all queues.
 - login/logout agent in all his queues also with a selection of multiple agents
 
 
+<a name="toc_4"/>
 
 ## Summary tab functionalities
 
@@ -88,6 +106,7 @@ Each graphic reports data about all queues.
 - number of invalid call and percentage of, waiting min, max, average, duration min, max average
  
 
+<a name="toc_5"/>
 
 ## Lost Call tab
 
@@ -96,6 +115,7 @@ Each graphic reports data about all queues.
 - The list shows the agents of the queue where the call has been lost.
 
 
+<a name="toc_6"/>
 
 ## Dashboard tab:
 
