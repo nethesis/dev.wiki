@@ -43,15 +43,15 @@ The QM shows the data about **ONLY the current day.**
 
 ## Realtime tab functionalities
 
-### Queue: the need is to have some graphics about the total data of
-- Total calls
-- Waiting calls
-- Connected calls
-- Online agents
-- Paused agents
-- Offline agents
-- Talking agents
-- Free agents
+**Queue: the need is to have some graphics about the total data of**
+- total calls
+- waiting calls
+- connected calls
+- online agents
+- paused agents
+- offline agents
+- talking agents
+- free agents
 
 Each graphic reports data about all queues.
 
