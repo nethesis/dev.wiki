@@ -90,6 +90,7 @@ Each graphic reports data about all queues.
 
 
 ## Lost Call tab
+
 - List of lost call with date, queue, caller name and number …. like CTI module
 - No recall function but notification of lost call to an agent chosen from a list.
 - The list shows the agents of the queue where the call has been lost.
