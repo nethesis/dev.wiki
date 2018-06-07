@@ -55,36 +55,38 @@ The QM shows the data about **ONLY the current day.**
 
 Each graphic reports data about all queues.
 
-### Agent:
-- Status (login,logout, pause) for own queues 
+**Agent:**
+- status (login, logout, pause) for own queues 
 - extension status (registered, ringing, busy, unregistered)
 - time from last call for own queues 
-- Pause (time start) for own queues, agent in all his queues also with a selection of multiple agents
+- pause (time start) for own queues, agent in all his queues also with a selection of multiple agents
 - answered calls for own queues 
 - login/logout agent in all his queues also with a selection of multiple agents
 
 
-## Summary tab functionality:
 
-- agent 
-- status, 
-- answered calls, 
-- missed calls, 
-- calls length (min, max, average, total), 
-- last login, last logout, 
-- time from last call, 
-- logon, 
-- pause time, 
-- pause/logon time, 
-- employment.
+## Summary tab functionalities
 
-## Queue the need is to have some graphics about the total data of:
-- number of entered calls, 
-- number of processed calls and percentage of, 
-- number of calls processed before service level and percentage of, 
-- number of failed calls and  percentage of, 
-- number of failed calls for timeout, empty call, full call ….,
-- number of invalid call and percentage of, waiting min, max, average, duration min, max average. 
+**Agent:**
+- status
+- answered calls
+- missed calls
+- calls length (min, max, average, total)
+- last login, last logout
+- time from last call
+- logon
+- pause time
+- pause/logon time
+- employment
+
+**Queue the need is to have some graphics about the total data of:**
+- number of entered calls
+- number of processed calls and percentage of
+- number of calls processed before service level and percentage of
+- number of failed calls and  percentage of
+- number of failed calls for timeout, empty call, full call …
+- number of invalid call and percentage of, waiting min, max, average, duration min, max average
+ 
 
 
 ## Lost Call tab
