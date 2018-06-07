@@ -51,7 +51,13 @@ _Data to be showed_
         - counter part number
         - call direction
         - call duration
-    - status color: green (agent is logged in into the queue and is free), gray (agent is logged-out from the queue), orange (call taken from another queue), blue (call taken from current queue), red (call not belonging to any queue), yellow (the agent is in pause status)
+    - status color:
+        - green (agent is logged in into the queue and is free)
+        - gray (agent is logged-out from the queue)
+        - orange (call taken from another queue)
+        - blue (call taken from current queue)
+        - red (call not belonging to any queue)
+        - yellow (the agent is in pause status)
 - show realtime queue status:
     - numbers of calls
     - waiting calls
