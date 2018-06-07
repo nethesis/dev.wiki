@@ -41,6 +41,17 @@ _Actions_
 
 _Data to be showed_
 
+- for each agent:
+    - name
+    - user presence ?
+    - extension id (main extension)
+    - extension status (dnd, call-forward destination ?)
+    - list of the queues to which he belong ?
+    - current call information:
+        - counter part number
+        - call direction
+        - call duration
+    - status color: green (agent is logged in into the queue and is free), gray (agent is logged-out from the queue), orange (call taken from another queue), blue (call taken from current queue), red (call not belonging to any queue), yellow (the agent is in pause status)
 - show realtime queue status:
     - numbers of calls
     - waiting calls
