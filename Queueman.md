@@ -41,33 +41,7 @@ The QM shows the data about **ONLY the current day.**
 
 
 
-### Show realtime queue status:
-
-- numbers of calls
-- waiting calls
-- connected calls
-- online agents
-- paused agents
-- offline agents
-- connected agents
-- free agents
-- busy agents for calls not in the queue
-
-### Queue (Actual queues summary):
-
-- number of entered calls
-- number of processed calls and percentage of
-- number of calls processed before service level and percentage of
-- number of failed calls and percentage of
-- number of failed calls for timeout, empty call, full call ….
-- number of invalid call and percentage of
-- waiting min max
-- average
-- duration min
-- max average
-
-
-## Realtime tab functionality.
+## Realtime tab functionalities
 
 ### Queue: the need is to have some graphics about the total data of
 - Total calls
