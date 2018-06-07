@@ -108,7 +108,8 @@ The alarms can be:
 
 A popup must notify an alarm.
 
-The dashboard has also some “commercial” data:
+The dashboard has also some "commercial" data:
+
 - graphs to show call center data (call distribution, call outcome, agent distribution)
 - top 10 agents with high employment
-- ………
+- ...
