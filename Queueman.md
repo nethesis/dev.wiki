@@ -1,10 +1,13 @@
 # Queueman
 
-If possible Queuman will be insert into NethCTI.
+QueueMan (QM) will be present into NethCTI as a new tab next to “operators”,”phonebook”, ...
+All the concepts of old “queueman” application remain valid for the new one.
+From the settings page of cti, user can choose the queues to be displayed among those allowed by the administrator from the wizard.
 
-In the settings in the NethCTI client choose the queues to be displayed among those allowed by the administrator from the wizard.
+The QM must be enabled per user by the admin using the specific permission inside profiles called “QueueMan”. Enabling it, a list of all queues is showed and the admin selectively enable each of them.
 
-The queueman shows the data about ONLY of the current day.
+The QM shows the data about **ONLY the current day.**
+
 
 ## Queue tab functionality (one for every queues)
 
