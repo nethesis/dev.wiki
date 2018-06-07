@@ -68,17 +68,14 @@ _Data to be showed_
     - connected agents
     - free agents
     - busy agents for calls not in the queue
-- queue (actual queue summary):
+- queue (actual queue summary - not real-time but from midnight to now):
     - number of entered calls
     - number of processed calls and percentage of
-    - number of calls processed before service level and percentage of
+    - number of calls processed before service level (<60 of old queueman) and percentage of
     - number of failed calls and percentage of
     - number of failed calls for timeout, empty call, full call ….
     - number of invalid call and percentage of
-    - waiting min max
-    - average
-    - duration min
-    - max average
+    - min, max & average for waiting and connected calls (from midnight)
 
 
 <a name="toc_3"/>
