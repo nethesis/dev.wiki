@@ -1,6 +1,6 @@
 # Queueman
 
-QueueMan (QM) will be present into NethCTI as a new tab next to “operators”,”phonebook”, ...
+QueueMan (QM) will be present into NethCTI as a **new tab** next to “operators”,”phonebook”, ...
 All the concepts of old “queueman” application remain valid for the new one.
 From the settings page of cti, user can choose the queues to be displayed among those allowed by the administrator from the wizard.
 
