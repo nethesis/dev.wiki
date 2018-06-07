@@ -1,6 +1,6 @@
 ## Table of Contents  
 1. [Queueman](#toc_1)  
-1. [Queue tab functionalities (one for each queues)](#toc_2)  
+1. [STEP 1 - Queue tab functionalities (one for each queues)](#toc_2)  
 1. [Realtime tab functionalities](#toc_3)  
 1. [Summary tab functionalities](#toc_4)  
 1. [Lost Call tab](#toc_5)  
@@ -25,7 +25,7 @@ The QM shows the data about **ONLY the current day.**
 
 <a name="toc_2"/>
 
-## Queue tab functionalities (one for each queues)
+## STEP 1 - Queue tab functionalities (one for each queues)
 
 - login/logout any agent in/from all their queues also with a selection of multiple agents
 - paused/resume a single agent
