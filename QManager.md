@@ -43,10 +43,10 @@ _Data to be showed_
 
 - for each agent:
     - name
-    - user presence ?
     - extension id (main extension)
-    - extension status (dnd, call-forward destination ?)
-    - list of the queues to which he belong ?
+    - extension real-time status (green, red, ...)
+    - extension status (dnd, call-forward with destination with icons). It corresponds to user presence. It has precedence on previous status: e.g. when dnd is enabled below color is not showed
+    - list of the queues to which he belong
     - current call information:
         - counter part number
         - call direction
