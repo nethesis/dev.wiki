@@ -1,3 +1,5 @@
+{:toc}
+
 # Queueman
 
 QueueMan (QM) will be present into NethCTI as a **new tab** next to “operators”,”phonebook”, ...
