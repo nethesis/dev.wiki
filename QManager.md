@@ -28,13 +28,19 @@ The QM shows the data about **ONLY the current day.**
 ## STEP 1 - Queue tab functionalities (one for each queues)
 
 - show a tab for each queue
+- showed agents are only those that belong to the queue
+
+_Actions_
+
 - login/logout any agent in/from all their queues also with a selection of multiple agents
 - paused/resume a single agent
-- showed agents are only those that belong to the queue
 - drag and drop a waiting call to an agent or by using a contextual menu
 - change the order of waiting calls (drag & drop) by changing the priority of the call
 - chat with agents
 - spy & intrude in all agents calls
+
+_Data to be showed_
+
 - show realtime queue status:
     - numbers of calls
     - waiting calls
