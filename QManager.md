@@ -1,5 +1,5 @@
 ## Table of Contents  
-1. [Queueman](#toc_1)  
+1. [QManager](#toc_1)  
 1. [STEP 1 - Queue tab functionalities (one for each queues)](#toc_2)  
 1. [Realtime tab functionalities](#toc_3)  
 1. [Summary tab functionalities](#toc_4)  
@@ -12,13 +12,13 @@
 
 <a name="toc_1"/>
 
-# Queueman
+# QManager
 
-QueueMan (QM) will be present into NethCTI as a **new tab** next to “operators”,”phonebook”, ...
+QManager (QM) will be present into NethCTI as a **new tab** next to “operators”,”phonebook”, ...
 All the concepts of old “queueman” application remain valid for the new one.
 From the settings page of cti, user can choose the queues to be displayed among those allowed by the administrator from the wizard.
 
-The QM must be enabled per user by the admin using the specific permission inside profiles called “QueueMan”. Enabling it, a list of all queues is showed and the admin selectively enable each of them.
+The QM must be enabled per user by the admin using the specific permission inside profiles called “QManager”. Enabling it, a list of all queues is showed and the admin selectively enable each of them.
 
 The QM shows the data about **ONLY the current day.**
 
