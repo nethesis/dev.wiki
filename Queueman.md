@@ -91,7 +91,7 @@ Each graphic reports data about all queues.
 
 ## Lost Call tab
 
-- List of lost call with date, queue, caller name and number …. like CTI module
+- List of lost call with date, queue, caller name and number ... like CTI module.
 - No recall function but notification of lost call to an agent chosen from a list.
 - The list shows the agents of the queue where the call has been lost.
 
@@ -99,9 +99,9 @@ Each graphic reports data about all queues.
 
 ## Dashboard tab:
 
-The scope of the dashboard tab is:
-To have a place to see all the current alarms.
-The alarms are  
+The scope of the dashboard tab is to have a place to see all the current **alarms**.
+The alarms can be:
+  
 - warning for too many calls waiting in a queue
 - warning for too many busy agents
 - warning for waiting times too high
