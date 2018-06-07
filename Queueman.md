@@ -9,14 +9,37 @@ The QM must be enabled per user by the admin using the specific permission insid
 The QM shows the data about **ONLY the current day.**
 
 
-## Queue tab functionality (one for every queues)
+## Queue tab functionalities (one for each queues)
 
-- login/logout of every agents in all their queues also with a selection of multiple agents
+- login/logout any agent in/from all their queues also with a selection of multiple agents
 - paused/resume a single agent
-- drag and drop a waiting call to an agent or use a contextual menu
-- change the order of waiting calls (drag&drop) by changing the priority of the call
-- Chat with agents
-- Spy and intrude in all agents calls
+- drag and drop a waiting call to an agent or by using a contextual menu
+- change the order of waiting calls (drag & drop) by changing the priority of the call
+- chat with agents
+- spy & intrude in all agents calls
+- show realtime queue status:
+    - numbers of calls
+    - waiting calls
+    - connected calls
+    - online agents
+    - paused agents
+    - offline agents
+    - connected agents
+    - free agents
+    - busy agents for calls not in the queue
+- queue (actual queue summary):
+    - number of entered calls
+    - number of processed calls and percentage of
+    - number of calls processed before service level and percentage of
+    - number of failed calls and percentage of
+    - number of failed calls for timeout, empty call, full call ….
+    - number of invalid call and percentage of
+    - waiting min max
+    - average
+    - duration min
+    - max average
+
+
 
 ### Show realtime queue status:
 
