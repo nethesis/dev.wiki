@@ -131,6 +131,7 @@ Sort methods for agents:
 - calls length (min, max, average, total)
 - last login, last logout
 - time from last call (in or out)
+- time at phone
 - logon
 - pause time
 - pause/logon time
