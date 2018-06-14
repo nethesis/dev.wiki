@@ -100,7 +100,7 @@ Each graphic reports data about all queues.
 - datetime of last logout
 - datetime of last started pause ( can be the current pause: in this case is yellow)
 - duration of last pause ( can be the current pause: in this case is yellow)
-- extension status (registered, ringing, busy(in->caller number/name or out->called number/name), unregistered)
+- extension status (registered, ringing, busy(in->caller number/name or out->called number/name) (conversation time), unregistered)
 - number of answered calls for own queues (A)
 - time from last call for own queues (B)
 - sort agents by name
