@@ -95,14 +95,29 @@ _Data to be showed_
 Each graphic reports data about all queues.
 
 **Agent:**
-- status (login, logout, pause) for own queues 
+- status (login, logout, pause) for own queues
+- datetime of last login
+- datetime of last logout
+- datetime of last started pause ( can be the current pause: in this case is yellow)
+- duration of last pause ( can be the current pause: in this case is yellow)
 - extension status (registered, ringing, busy, unregistered)
-- time from last call for own queues 
-- pause (time start) for own queues, agent in all his queues also with a selection of multiple agents
-- answered calls for own queues 
+- number of answered calls for own queues (A)
+- time from last call for own queues (B)
+- sort agents by name
+
+Actions:
+- pause/unpause agent in all his queues also with a selection of multiple agents
 - login/logout agent in all his queues also with a selection of multiple agents
 
-1) ??? ANY KIND OF SORT ???
+Filter methods for agents:
+- by "status login" (from oldest)
+- by "status logout" (from oldest)
+- by "status pause" (from oldest)
+- by name, extension
+
+Sort methods for agents:
+- number of answered calls for own queues (A)
+- time from last call for own queues (B)
 
 <a name="toc_4"/>
 
