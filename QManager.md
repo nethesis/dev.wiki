@@ -102,6 +102,7 @@ Each graphic reports data about all queues.
 - answered calls for own queues 
 - login/logout agent in all his queues also with a selection of multiple agents
 
+1) ??? ANY KIND OF SORT ???
 
 <a name="toc_4"/>
 
