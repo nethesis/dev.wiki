@@ -126,10 +126,11 @@ Sort methods for agents:
 **Agent:**
 - status
 - answered calls
+- outgoing calls
 - missed calls
 - calls length (min, max, average, total)
 - last login, last logout
-- time from last call
+- time from last call (in or out)
 - logon
 - pause time
 - pause/logon time
