@@ -7,6 +7,8 @@
     1. spy a call
     2. call for example "7777" that test an inbound route
     3. Outbound route with password
+    4. call a queue
+    5. call a conference
 - [ ] call: if the caller/called has not a name, the number is shown twice
 - [ ] call: "Hangup" button in top bar does not work for incoming call
 - [ ] call: call management box show "switch" button even when the user has only one extension (it must be hidden)
