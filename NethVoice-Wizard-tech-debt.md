@@ -3,6 +3,8 @@
 - [x] devices page: groups select goes down the footer (add padding-bottom to wizard-pf-contents)
 - [ ] change menu voice from settings to password (or add here some other settings )From [Projetc Card](https://github.com/nethesis/dev/projects/1#card-6159134)
 - [ ] Remove Legacy/UC: just use internal/external user providers
+  Also, add user and import from csv isn't shown if mode is UC but user provider is installed locally. 
+  - [ ] If user provider isn't installed and remote isn't configured, ask to install (like old legacy)
 - [ ] add an example CSV file download or an explanation
 - [ ] select a default profile in wizard profiles page  to add automatically to users
 - [ ] set IT as default language and download it automatically
