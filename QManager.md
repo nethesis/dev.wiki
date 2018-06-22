@@ -32,33 +32,34 @@ The QM shows the data about **ONLY the current day.**
 
 _Actions_
 
-- login/logout any agent in/from all their queues also with a selection of multiple agents
-- paused/resume a single agent
-- drag and drop a waiting call to an agent or by using a contextual menu
-- change the order of waiting calls (drag & drop) by changing the priority of the call
-- chat with agents
-- spy & intrude in all agents calls
+- [x] login/logout any agent in/from all their queues
+- [ ] login/logout any agent in/from all their queues with a selection of multiple agents
+- [x] paused/resume a single agent
+- [ ] drag and drop a waiting call to an agent or by using a contextual menu
+- [ ] change the order of waiting calls (drag & drop) by changing the priority of the call (from the second call: the first one remains unchanged)
+- [x] chat with agents
+- [x] spy & intrude in all agents calls
 
 _Data to be showed_
 
 - for each agent:
-    - name
-    - extension id (main extension)
-    - extension real-time status (green, red, ...)
-    - extension status (dnd, call-forward with destination with icons). It corresponds to user presence. It has precedence on previous status: e.g. when dnd is enabled below color is not showed
-    - list of the queues to which he belong
-    - current call information:
+    - [x] name
+    - [x] extension id (main extension)
+    - [x] extension real-time status (green, red, ...)
+    - [ ] extension status (dnd, call-forward with destination with icons). It corresponds to user presence. It has precedence on previous status: e.g. when dnd is enabled below color is not showed
+    - [ ] list of the queues to which he belong
+    - [x] current call information:
         - counter part number
         - call direction
         - call duration
-    - status color:
+    - [x] status color:
         - green (agent is logged in into the queue and is free)
         - gray (agent is logged-out from the queue)
         - orange (call taken from another queue)
         - blue (call taken from current queue)
         - red (call not belonging to any queue)
         - yellow (the agent is in pause status)
-- show realtime queue status:
+- [x] show realtime queue status:
     - numbers of calls
     - waiting calls
     - connected calls
@@ -69,13 +70,13 @@ _Data to be showed_
     - free agents
     - busy agents for calls not in the queue
 - queue (actual queue summary - not real-time but from midnight to now):
-    - number of entered calls
-    - number of processed calls and percentage of
-    - number of calls processed before service level (<60 of old queueman) and percentage of
-    - number of failed calls and percentage of
-    - number of failed calls for timeout, empty call, full call ….
-    - number of invalid call and percentage of
-    - min, max & average for waiting and connected calls (from midnight)
+    - [x] number of entered calls
+    - [x] number of processed calls and percentage of
+    - [x] number of calls processed before service level (<60 of old queueman) and percentage of
+    - [x] number of failed calls and percentage of
+    - [x] number of failed calls for timeout, empty call, full call ….
+    - [x] number of invalid call and percentage of
+    - [ ] min, max & average for waiting and connected calls (from midnight)
 
 
 <a name="toc_3"/>
