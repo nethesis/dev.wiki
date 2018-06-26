@@ -47,7 +47,7 @@ _Data to be showed_
     - [x] extension id (main extension)
     - [x] extension real-time status (green, red, ...)
     - [x] extension status (dnd, call-forward with destination with icons). It corresponds to user presence. It has precedence on previous status: e.g. when dnd is enabled below color is not showed
-    - [ ] list of the queues to which he belong
+    - [ ] list of the queues to which he belong (seb)
     - [x] current call information:
         - counter part number
         - call direction
