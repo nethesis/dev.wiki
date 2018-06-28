@@ -83,15 +83,16 @@ _Data to be showed_
 
 ## Realtime tab functionalities
 
-**Queue: the need is to have some graphics about the total data of**
-- total calls
-- waiting calls
-- connected calls
-- online agents
-- paused agents
-- offline agents
-- talking agents
-- free agents
+**Queue: the need is to have two graphics (bar chart) about the total data of**
+1) total calls
+   waiting calls
+   connected calls
+
+2) online agents
+   paused agents
+   offline agents
+   talking agents
+   free agents
 
 Each graphic reports data about all queues.
 
