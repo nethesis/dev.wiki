@@ -1,6 +1,6 @@
 ## Table of Contents  
 1. [QManager](#toc_1)  
-1. ~[STEP 1 - Queue tab functionalities (one for each queues)](#toc_2)~
+1. [STEP 1 - Queue tab functionalities (one for each queues)](#toc_2) (doing...)
 1. [STEP 2 - Realtime tab functionalities](#toc_3)  
 1. [Summary tab functionalities](#toc_4)  
 1. [Lost Call tab](#toc_5)  
