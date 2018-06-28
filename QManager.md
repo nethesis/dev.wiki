@@ -42,17 +42,17 @@ _Actions_
 
 _Data to be showed_
 
-- for each agent:
-    - [x] name
-    - [x] extension id (main extension)
-    - [x] extension real-time status (green, red, ...)
-    - [x] extension status (dnd, call-forward with destination with icons). It corresponds to user presence. It has precedence on previous status: e.g. when dnd is enabled below color is not showed
-    - [x] list of the queues to which he belong
-    - [x] current call information:
+- [x] for each agent:
+    - name
+    - extension id (main extension)
+    - extension real-time status (green, red, ...)
+    - extension status (dnd, call-forward with destination with icons). It corresponds to user presence. It has precedence on previous status: e.g. when dnd is enabled below color is not showed
+    - list of the queues to which he belong
+    - current call information:
         - counter part number
         - call direction
         - call duration
-    - [x] status color:
+    - status color:
         - green (agent is logged in into the queue and is free)
         - gray (agent is logged-out from the queue)
         - orange (call taken from another queue)
@@ -69,14 +69,14 @@ _Data to be showed_
     - connected agents
     - free agents
     - busy agents for calls not in the queue
-- queue (actual queue summary - not real-time but from midnight to now):
-    - [x] number of entered calls
-    - [x] number of processed calls and percentage of
-    - [x] number of calls processed before service level (<60 of old queueman) and percentage of
-    - [x] number of failed calls and percentage of
-    - [x] number of failed calls for timeout, empty call, full call ….
-    - [x] number of invalid call and percentage of
-    - [ ] min, max & average for waiting and connected calls (from midnight)
+- [x] queue (actual queue summary - not real-time but from midnight to now):
+    - number of entered calls
+    - number of processed calls and percentage of
+    - number of calls processed before service level (<60 of old queueman) and percentage of
+    - number of failed calls and percentage of
+    - number of failed calls for timeout, empty call, full call ….
+    - number of invalid call and percentage of
+    - min, max & average for waiting and connected calls (from midnight)
 
 
 <a name="toc_3"/>
