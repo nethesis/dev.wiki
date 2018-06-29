@@ -83,20 +83,28 @@ _Data to be showed_
 
 ## Realtime tab functionalities
 
-**Queue: the need is to have two graphics (bar chart) about the total data of**
-1) total calls
-   waiting calls
-   connected calls
+**Queue section**
 
-2) online agents
-   paused agents
-   offline agents
-   talking agents
-   free agents
+Realize a bar chart for each queue with the total real-time data of:
 
-Each graphic reports data about all queues.
+1. total calls
+1. waiting calls
+1. connected calls
 
-**Agent:**
+Realize a bar chart for each agent with the real-time data of:
+
+1. online agents
+1. paused agents
+1. offline agents
+1. talking agents
+1. free agents
+
+Note: each graphic reports data about a single queue.
+
+**Agent section**
+
+For each agent a graphic box must be showed each containing the following data for each belonging queue:
+
 - status (login, logout, pause) for own queues
 - datetime of last login
 - datetime of last logout
@@ -107,17 +115,21 @@ Each graphic reports data about all queues.
 - time from last call for own queues (B)
 - sort agents by name
 
-Actions:
+For each agent the user can do the following **actions:**
+
 - pause/unpause agent in all his queues also with a selection of multiple agents
 - login/logout agent in all his queues also with a selection of multiple agents
 
-Filter methods for agents:
-- by "status login" (from oldest)
-- by "status logout" (from oldest)
-- by "status pause" (from oldest)
-- by name, extension
+The user can **filter** the agents by:
 
-Sort methods for agents:
+- "status login" (from oldest)
+- "status logout" (from oldest)
+- "status pause" (from oldest)
+- name
+- extension
+
+The user can **sort** the agents by:
+
 - number of answered calls for own queues (A)
 - time from last call for own queues (B)
 
