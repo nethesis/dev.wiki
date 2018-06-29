@@ -85,6 +85,17 @@ _Data to be showed_
 
 **Queue section**
 
+- [ ] Realize a set of counter with data about all queues:
+
+1. total calls
+1. waiting calls
+1. connected calls
+1. online agents
+1. paused agents
+1. offline agents
+1. talking agents
+1. free agents
+
 - [ ] Realize a bar chart for each queue with the total real-time data of:
 
 1. total calls
