@@ -85,13 +85,13 @@ _Data to be showed_
 
 **Queue section**
 
-Realize a bar chart for each queue with the total real-time data of:
+- [ ] Realize a bar chart for each queue with the total real-time data of:
 
 1. total calls
 1. waiting calls
 1. connected calls
 
-Realize a bar chart for each agent with the real-time data of:
+- [ ] Realize a bar chart for each agent with the real-time data of:
 
 1. online agents
 1. paused agents
@@ -103,7 +103,7 @@ Note: each graphic reports data about a single queue.
 
 **Agent section**
 
-For each agent a graphic box must be showed each containing the following data for each belonging queue:
+- [ ] For each agent a graphic box must be showed each containing the following data for each belonging queue:
 
 - status (login, logout, pause) for own queues
 - datetime of last login
@@ -115,12 +115,12 @@ For each agent a graphic box must be showed each containing the following data f
 - time from last call for own queues (B)
 - sort agents by name
 
-For each agent the user can do the following **actions:**
+- [ ] For each agent the user can do the following **actions:**
 
 - pause/unpause agent in all his queues also with a selection of multiple agents
 - login/logout agent in all his queues also with a selection of multiple agents
 
-The user can **filter** the agents by:
+- [ ] The user can **filter** the agents by:
 
 - "status login" (from oldest)
 - "status logout" (from oldest)
@@ -128,7 +128,7 @@ The user can **filter** the agents by:
 - name
 - extension
 
-The user can **sort** the agents by:
+- [ ] The user can **sort** the agents by:
 
 - number of answered calls for own queues (A)
 - time from last call for own queues (B)
