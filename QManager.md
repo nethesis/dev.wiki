@@ -85,7 +85,7 @@ _Data to be showed_
 
 **Queue section**
 
-- [ ] Realize a set of counter with data about all queues:
+- [x] Realize a set of counter with data about all queues:
 
 1. total calls
 1. waiting calls
