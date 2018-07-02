@@ -102,7 +102,7 @@ _Data to be showed_
 1. waiting calls
 1. connected calls
 
-- [ ] Realize a bar chart for each agent with the real-time data of:
+- [ ] Realize a bar chart for each queue with the real-time data of:
 
 1. online agents
 1. paused agents
