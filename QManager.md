@@ -96,7 +96,7 @@ _Data to be showed_
 1. talking agents
 1. free agents
 
-- [ ] Realize a bar chart for each queue with the total real-time data of:
+- [x] Realize a bar chart for each queue with the total real-time data of:
 
 1. total calls
 1. waiting calls
