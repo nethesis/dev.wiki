@@ -128,8 +128,10 @@ Note: each graphic reports data about a single queue.
 
 - [ ] For each agent the user can do the following **actions:**
 
-- pause/unpause agent in all his queues also with a selection of multiple agents
-- login/logout agent in all his queues also with a selection of multiple agents
+- pause/unpause agent in all his queues
+- pause/unpause agent in all his queues with a selection of multiple agents
+- login/logout agent in all his queues
+- login/logout agent in all his queues with a selection of multiple agents
 
 - [ ] The user can **filter** the agents by:
 
