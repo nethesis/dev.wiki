@@ -117,14 +117,14 @@ Note: each graphic reports data about a single queue.
 - [ ] For each agent a graphic box must be showed each containing the following data for each belonging queue:
 
 - status (login, logout, pause) for own queues
+- extension status (registered, ringing, busy(in->caller number/name or out->called number/name) (conversation time), unregistered)
 - datetime of last login
 - datetime of last logout
 - datetime of last started pause ( can be the current pause: in this case is yellow)
 - duration of last pause ( can be the current pause: in this case is yellow)
-- extension status (registered, ringing, busy(in->caller number/name or out->called number/name) (conversation time), unregistered)
 - number of answered calls for own queues (A)
 - time from last call for own queues (B)
-- sort agents by name
+- default sort agents by name
 
 - [ ] For each agent the user can do the following **actions:**
 
