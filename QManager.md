@@ -124,7 +124,7 @@ Note: each graphic reports data about a single queue.
 - duration of last pause ( can be the current pause: in this case is yellow)
 - number of answered calls for own queues (A)
 - time from last call for own queues (B)
-- default sort agents by name
+- default sort agents by name ???
 
 - [ ] For each agent the user can do the following **actions:**
 
