@@ -135,9 +135,6 @@ Note: each graphic reports data about a single queue.
 
 - [ ] The user can **filter** the agents by:
 
-- "status login" (from oldest)
-- "status logout" (from oldest)
-- "status pause" (from oldest)
 - name
 - extension
 
