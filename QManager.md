@@ -35,7 +35,7 @@ _Actions_
 - [x] login/logout any agent in/from all their queues
 - [ ] login/logout any agent in/from all their queues with a selection of multiple agents
 - [x] paused/resume a single agent
-- [ ] drag and drop a waiting call to an agent or by using a contextual menu
+- [X] drag and drop a waiting call to an agent or by using a contextual menu
 - [ ] change the order of waiting calls (drag & drop) by changing the priority of the call (from the second call: the first one remains unchanged)
 - [x] chat with agents
 - [x] spy & intrude in all agents calls
