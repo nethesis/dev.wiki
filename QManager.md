@@ -114,7 +114,7 @@ Note: each graphic reports data about a single queue.
 
 **Agent section**
 
-- [ ] For each agent a graphic box must be showed each containing the following data for each belonging queue:
+- [X] For each agent a graphic box must be showed each containing the following data for each belonging queue:
 
 - status (login, logout, pause) for own queues
 - extension status (registered, ringing, busy(in->caller number/name or out->called number/name) (conversation time), unregistered)
@@ -126,19 +126,19 @@ Note: each graphic reports data about a single queue.
 - time from last call for own queues (B)
 - default sort agents by name ???
 
-- [ ] For each agent the user can do the following **actions:**
+- [X] For each agent the user can do the following **actions:**
 
 - pause/unpause agent in all his queues
 - pause/unpause agent in all his queues with a selection of multiple agents
 - login/logout agent in all his queues
 - login/logout agent in all his queues with a selection of multiple agents
 
-- [ ] The user can **filter** the agents by:
+- [X] The user can **filter** the agents by:
 
 - name
 - extension
 
-- [ ] The user can **sort** the agents by:
+- [X] The user can **sort** the agents by:
 
 - number of answered calls for own queues (A)
 - time from last call for own queues (B)
