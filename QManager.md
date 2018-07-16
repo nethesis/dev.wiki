@@ -126,8 +126,8 @@ Note: each graphic reports data about a single queue.
 - time from last call for own queues (B)
 - default sort agents by name ???
 
-- For each agent the user can do the following **actions:**
 
+For each agent the user can do the following **actions:**
 - [x] pause/unpause agent in all his queues
 - [ ] pause/unpause agent in all his queues with a selection of multiple agents
 - [x] login/logout agent in all his queues
