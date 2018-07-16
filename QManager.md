@@ -177,6 +177,7 @@ For each agent the user can do the following **actions:**
 - List of lost call with date, queue, caller name and number ... like CTI module.
 - No recall function but notification of lost call to an agent chosen from a list.
 - The list shows the agents of the queue where the call has been lost.
+- Check community requests and discuss...
 
 
 <a name="toc_6"/>
