@@ -156,10 +156,10 @@ For each agent the user can do the following **actions:**
 - last login, last logout
 - time from last call (in or out)
 - time at phone
-- logon
-- pause time
-- pause/logon time
-- employment
+- logon: total time passed into the queues
+- pause time: total time passed in pause status in all the queues
+- pause/logon time ???
+- employment ???
 
 **Queue the need is to have some graphics about the total data of:**
 - number of entered calls
