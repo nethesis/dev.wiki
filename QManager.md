@@ -161,7 +161,7 @@ For each agent the user can do the following **actions:**
 - pause/logon time ???
 - employment ???
 
-**Queue the need is to have some graphics about the total data of:**
+**Queue the need is to have some graphics about the total data of:** ???
 - number of entered calls
 - number of processed calls and percentage of
 - number of calls processed before service level and percentage of
