@@ -158,8 +158,8 @@ For each agent the user can do the following **actions:**
 - time at phone
 - logon: total time passed into the queues
 - pause time: total time passed in pause status in all the queues
-- pause/logon time ???
-- employment ???
+- pause/logon time ??? (percentage of pause on logon)
+- employment ??? (percentage of time at phone on logon)
 
 **Queue the need is to have some graphics about the total data of:** ???
 - number of entered calls
