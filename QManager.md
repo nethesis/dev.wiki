@@ -171,7 +171,8 @@ bar chart for each of the followings (try to group them if it is possible):
 - number of calls processed before service level and percentage of
 - number of failed calls and  percentage of
 - number of failed calls for timeout, empty call, full call …
-- number of invalid call and percentage of, waiting min, max, average, duration min, max average
+- number of invalid call and percentage of
+- waiting min, max, average, duration min, max average
  
 
 <a name="toc_5"/>
