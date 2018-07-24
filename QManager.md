@@ -148,20 +148,22 @@ For each agent the user can do the following **actions:**
 ## Summary tab functionalities
 
 **Agent:**
-- status
+- status (extension & agents for each queue)
 - answered calls
 - outgoing calls
 - missed calls (all not answered calls, also if the call has been taken from another user)
 - calls length (min, max, average, total incoming, total outgoing)
 - last login, last logout
 - time from last call (in or out)
-- time at phone
+- time at phone (total incoming + total outgoing)
+
+For each queue:
 - logon: total time passed into the queues
 - pause time: total time passed in pause status in all the queues
 - pause/logon time (percentage of pause on logon)
 - employment (percentage of time at phone on logon)
 
-**Queue the need is to have some graphics about the total data of:** ???
+**Queue the need is to have some graphics about the total data of:**
 - number of entered calls
 - number of processed calls and percentage of
 - number of calls processed before service level and percentage of
