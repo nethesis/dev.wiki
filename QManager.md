@@ -148,13 +148,13 @@ For each agent the user can do the following **actions:**
 ## Summary tab functionalities
 
 **Agent:**
-- [ ] status (extension & agents for each queue)
-- [ ] answered calls
+- [x] status (extension & agents for each queue)
+- [x] answered calls
 - [ ] outgoing calls
-- [ ] missed calls (all not answered calls, also if the call has been taken from another user)
+- [x] missed calls (all not answered calls, also if the call has been taken from another user)
 - [ ] calls length (min, max, average, total incoming, total outgoing)
-- [ ] last login, last logout
-- [ ] time from last call (in or out)
+- [x] last login, last logout
+- [x] time from last call (in or out)
 - [ ] time at phone (total incoming + total outgoing)
 
 For each queue:
