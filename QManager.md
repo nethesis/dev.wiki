@@ -164,7 +164,7 @@ For each queue:
 - [ ] employment (percentage of time at phone on logon)
 
 **Queue the need is to have some graphics about the total data of:**
-- [x] number of entered calls (of all queues) (pie chart: total of all queues and each section is a queue)
+- [ ] number of entered calls (of all queues) (pie chart: total of all queues and each section is a queue)
 
 bar chart for each of the followings (try to group them if it is possible):
 - [ ] number of processed calls and percentage of
