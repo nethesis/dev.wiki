@@ -155,7 +155,7 @@ For each agent the user can do the following **actions:**
 - [ ] calls length (min, max, average, total incoming, total outgoing)
 - [x] last login, last logout
 - [x] time from last call (in or out)
-- [ ] time at phone (total incoming + total outgoing)
+- [x] time at phone (total incoming + total outgoing)
 
 For each queue:
 - [ ] logon: total time passed into the queues
