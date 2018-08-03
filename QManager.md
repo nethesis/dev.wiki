@@ -152,7 +152,7 @@ For each agent the user can do the following **actions:**
 - [x] answered calls
 - [x] outgoing calls
 - [x] missed calls (all not answered calls, also if the call has been taken from another user)
-- [ ] calls length (min, max, average, total incoming, total outgoing)
+- [x] calls length (min (from both in&out), max(from both in&out), average(from both in&out), total incoming, total outgoing)
 - [x] last login, last logout
 - [x] time from last call (in or out)
 - [x] time at phone (total incoming + total outgoing)
