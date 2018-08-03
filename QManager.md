@@ -150,7 +150,7 @@ For each agent the user can do the following **actions:**
 **Agent:**
 - [x] status (extension & agents for each queue)
 - [x] answered calls
-- [ ] outgoing calls
+- [x] outgoing calls
 - [x] missed calls (all not answered calls, also if the call has been taken from another user)
 - [ ] calls length (min, max, average, total incoming, total outgoing)
 - [x] last login, last logout
