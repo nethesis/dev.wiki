@@ -1,3 +1,4 @@
+- [ ] server: log as a warning message the removing of audio message used for offhour service (it could be useful to know who have deleted an audio message)
 - [ ] choise of default extension: not menù when login is made using url different from https://192.168.5.211/cti/#
 - [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work)
 - [ ] streaming: hide the service if the user does not have the permission
