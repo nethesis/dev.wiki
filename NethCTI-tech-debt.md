@@ -1,3 +1,4 @@
+- [ ] choise of default extension: not menù when login is made using url different from https://192.168.5.211/cti/#
 - [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work)
 - [ ] streaming: hide the service if the user does not have the permission
 - [ ] queues: user does not view the pause reason of other agents
