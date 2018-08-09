@@ -14,7 +14,6 @@
 - [ ] call management box: give more prominence to "transfer" button ? (Bigger ?)
 - [ ] db: wrong query for "identity" customer card (nethcti3.customer_card). It is ```select * from phonebook where homephone like '%' or workphone like '%$NUMBER' or cellphone like '%$NUMBER' or fax like '%$NUMBER'```. Fix homephone search. to be ```where homephone like '%$NUMBER'```
 - [ ] notification: on osx clicking on desktop pop of incoming call, open chrome giving focus to the last opened tab. Investigate if it is possible to open chrome giving focus to cti tab (try it even on windows and linux). Facebook open chrome on its tab
-- [ ] parking: parking box remains busy after a call came back
 - [ ] parking: if the user using parking service and the admin remove "parking" permission, the reload is made but the parking service remains visible to the user. The reload must change the url and hide the parking service.
 - [ ] personal history: I do not see the calls that I receive as a group member (cri)
 - [ ] personal history: I do not see the company name (cri)
