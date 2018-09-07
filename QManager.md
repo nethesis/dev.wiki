@@ -159,7 +159,7 @@ For each agent the user can do the following **actions:**
 
 For each queue:
 - [ ] logon: total time passed into the queues
-- [ ] pause time: total time passed in pause status in all the queues
+- [x] pause time: total time passed in pause status in all the queues
 - [ ] pause/logon time (percentage of pause on logon)
 - [ ] employment (percentage of time at phone on logon)
 
