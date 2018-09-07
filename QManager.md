@@ -158,10 +158,10 @@ For each agent the user can do the following **actions:**
 - [x] time at phone (total incoming + total outgoing)
 
 For each queue:
-- [ ] logon: total time passed into the queues
+- [x] logon: total time passed into the queues
 - [x] pause time: total time passed in pause status in all the queues
-- [ ] pause/logon time (percentage of pause on logon)
-- [ ] employment (percentage of time at phone on logon)
+- [x] pause/logon time (percentage of pause on logon)
+- [x] employment (percentage of time at phone on logon)
 
 **Queue the need is to have some graphics about the total data of:**
 - [ ] number of entered calls (of all queues) (pie chart: total of all queues and each section is a queue)
