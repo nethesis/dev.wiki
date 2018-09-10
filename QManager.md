@@ -147,6 +147,8 @@ For each agent the user can do the following **actions:**
 
 ## Summary tab functionalities
 
+*Note: update every info every 2 minutes*
+
 **Agent:**
 - [x] status (extension & agents for each queue)
 - [x] answered calls
