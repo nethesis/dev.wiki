@@ -1,15 +1,15 @@
-- [] context intra-company to add in extension_custom for Intra-company trunk
-- [] IVR choices are not stored in DB to queue/inbound report
-- [] Is possible to find a way to lookup calls with an international prefix?
-- [] Inbound report shows name /company, on NethVoice they are in different fields
-- [] Hotel: clean code is not shown in feature code page
-- [] Add in feature_general and feature code page (like previous version) missing parameters: 
+- [ ] context intra-company to add in extension_custom for Intra-company trunk
+- [ ] IVR choices are not stored in DB to queue/inbound report
+- [ ] Is possible to find a way to lookup calls with an international prefix?
+- [ ] Inbound report shows name /company, on NethVoice they are in different fields
+- [ ] Hotel: clean code is not shown in feature code page
+- [ ] Add in feature_general and feature code page (like previous version) missing parameters: 
       * atxferdropcall
       * atxfernoanswertimeout
       * featuredigittimeout
       * atxferloopdelay
       * atxfercallbackretries
-- [] Campon doesn't work in Asterisk 13, it is possible to solve with a module to be used as a busy destination on extensions that replicates the functionality
+- [ ] Campon doesn't work in Asterisk 13, it is possible to solve with a module to be used as a busy destination on extensions that replicates the functionality
 
 
 - [x] Endpoint Manager: fix save function https://github.com/nethesis/dev/issues/5289
