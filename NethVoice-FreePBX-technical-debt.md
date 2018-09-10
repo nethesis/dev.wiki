@@ -4,11 +4,17 @@
 - [ ] Inbound report shows name /company, on NethVoice they are in different fields
 - [ ] Hotel: clean code is not shown in feature code page
 - [ ] Add in feature_general and feature code page (like previous version) missing parameters: 
+
       [ ] atxferdropcall
+
       [ ] atxfernoanswertimeout
+
       [ ] featuredigittimeout
+
       [ ] atxferloopdelay
+
       [ ] atxfercallbackretries
+
 - [ ] Campon doesn't work in Asterisk 13, it is possible to solve with a module to be used as a busy destination on extensions that replicates the functionality
 
 
