@@ -147,7 +147,7 @@ For each agent the user can do the following **actions:**
 
 ## Summary tab functionalities
 
-*Note: update every info every 2 minutes*
+*Note: update every info every 2 minutes / server data are updated every 25 seconds*
 
 **Agent:**
 - [x] status (extension & agents for each queue)
