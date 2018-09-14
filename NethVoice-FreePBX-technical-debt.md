@@ -3,6 +3,7 @@
 - [ ] Is possible to find a way to lookup calls with an international prefix?
 - [ ] Inbound report shows name /company, on NethVoice they are in different fields
 - [ ] Hotel: clean code is not shown in feature code page
+- [ ] Hotel: better login/landing https://partner.nethesis.it/t/nethhotel-14-quali-esperienze-avete-avuto-su-nuovi-impianti/226/8
 - [ ] Add in feature_general and feature code page (like previous version) missing parameters: 
 
      - [ ] atxferdropcall
