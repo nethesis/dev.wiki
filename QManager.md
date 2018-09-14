@@ -147,7 +147,7 @@ For each agent the user can do the following **actions:**
 
 ## Summary tab functionalities
 
-*Note: update every info every 2 minutes / server data are updated every 25 seconds*
+*Note: update every info every 2 minutes*
 
 **Agent:**
 - [x] status (extension & agents for each queue)
@@ -166,15 +166,15 @@ For each queue:
 - [x] employment (percentage of time at phone on logon)
 
 **Queue the need is to have some graphics about the total data of:**
-- [ ] number of entered calls (of all queues) (pie chart: total of all queues and each section is a queue)
+- [x] number of entered calls (of all queues) (pie chart: total of all queues and each section is a queue)
 
 bar chart for each of the followings (try to group them if it is possible):
-- [ ] number of processed calls and percentage of
-- [ ] number of calls processed before service level and percentage of
-- [ ] number of failed calls and  percentage of
-- [ ] number of failed calls for timeout, empty call, full call …
-- [ ] number of invalid call and percentage of
-- [ ] waiting min, max, average, duration min, max average
+- [x] number of processed calls and percentage of
+- [x] number of calls processed before service level and percentage of
+- [x] number of failed calls and  percentage of
+- [x] number of failed calls for timeout, empty call, full call …
+- [x] number of invalid call and percentage of
+- [x] waiting min, max, average, duration min, max average
  
 
 <a name="toc_5"/>
