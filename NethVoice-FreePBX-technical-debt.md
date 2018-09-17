@@ -2,7 +2,7 @@
 https://github.com/nethesis/dev/issues/5460
 - [ ] IVR choices are not stored in DB to queue/inbound report
 https://github.com/nethesis/dev/issues/5461
-- [ ] Is possible to find a way to lookup calls with an international prefix?  (?)
+- [ ] fix lookup when incoming caller ID has international prefix https://github.com/nethesis/dev/issues/5463
 - [ ] Inbound report shows name /company, on NethVoice they are in different fields (?)
 - [ ] Hotel: clean code is not shown in feature code page https://github.com/nethesis/dev/issues/5462
 - [ ] Hotel: better login/landing https://partner.nethesis.it/t/nethhotel-14-quali-esperienze-avete-avuto-su-nuovi-impianti/226/8
