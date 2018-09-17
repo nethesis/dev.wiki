@@ -22,7 +22,10 @@
 - [ ] Speed dial button must be shown only if a contact is mine
 - [ ] phonebook: if I choose company as grouping order clicking on a letter I expect that I will be shown a list of companies starting with the letter selected but the list shows companies with contacts initiated with the same letter.
 - [ ] history: add name for calls between extensions: if usual fields are empty, get clid column. In this case the content is ""Cancello" <301>" -> take only the name between ", also in last call on the right
+- [ ] oppanel: name and/or company fileds are superimposed on timer
 
+ ![](https://attachment.freshdesk.com/inline/attachment?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MzAzODczODE5MywiZG9tYWluIjoibmV0aGVzaXMuZnJlc2hkZXNrLmNvbSIsImFjY291bnRfaWQiOjIxNzM2fQ.XdX8lThH31oIgq3uUkWxcoa9dIvRQwj1TfOhCFDO7qc)
+   
 ## Improvements
 
 - [ ] queue: add custom pause reason for agents
