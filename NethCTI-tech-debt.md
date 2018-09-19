@@ -1,4 +1,3 @@
-- [ ] server: log as a warning message the removing of audio message used for offhour service (it could be useful to know who have deleted an audio message)
 - [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work)
 - [ ] **queues: waiting and connected call list is limited at 20 as maximum limit: other calls are not showed**
 - [ ] queues: user does not view the pause reason of other agents
@@ -29,6 +28,7 @@
    
 ## Improvements
 
+- [ ] server: log as a warning message the removing of audio message used for offhour service (it could be useful to know who have deleted an audio message)
 - [ ] queue: add custom pause reason for agents
 - [ ] personal history: for each entry add the destination (group or queue or direct) (cri)
 - [ ] switchboard history: for each entry add the description of a destination. E.g. 402 (Support Queue)
