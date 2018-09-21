@@ -1,3 +1,5 @@
+- [ ] Configuration page: add a filter to show only the devices of the selected user
+- [ ] Configuration page: add a button to start provisioning only of devices of the selected user
 - [X] CTI GROUPS: once a user has been removed, he remains into the groups where he was added. Step to reproduce: 1. create & configure a user 2. add it to a group 3. remove it disabling from the extensions page 4. the user reamins visible into the groups from the cti https://github.com/nethesis/nethvoice-wizard-restapi/pull/56
 - [ ] i18n: add spanish translation
 - [x] devices page: groups select goes down the footer (add padding-bottom to wizard-pf-contents)
