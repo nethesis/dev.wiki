@@ -1,15 +1,15 @@
 - [ ] Configuration page: add a filter to show only the devices of the selected user
 - [ ] Configuration page: add a button to start provisioning only of devices of the selected user
-- [X] CTI GROUPS: once a user has been removed, he remains into the groups where he was added. Step to reproduce: 1. create & configure a user 2. add it to a group 3. remove it disabling from the extensions page 4. the user reamins visible into the groups from the cti https://github.com/nethesis/nethvoice-wizard-restapi/pull/56
 - [ ] i18n: add spanish translation
-- [x] devices page: groups select goes down the footer (add padding-bottom to wizard-pf-contents)
 - [ ] change menu voice from settings to password (or add here some other settings )From [Projetc Card](https://github.com/nethesis/dev/projects/1#card-6159134)
 - [ ] Remove Legacy/UC: just use internal/external user providers
   Also, add user and import from csv isn't shown if mode is UC but user provider is installed locally. 
-  - [ ] If user provider isn't installed and remote isn't configured, ask to install (like old legacy)
+- [ ] If user provider isn't installed and remote isn't configured, ask to install (like old legacy)
 - [ ] add an example CSV file download or an explanation
 - [ ] select a default profile in wizard profiles page  to add automatically to users
 - [ ] set IT as default language and download it automatically
+- [X] CTI GROUPS: once a user has been removed, he remains into the groups where he was added. Step to reproduce: 1. create & configure a user 2. add it to a group 3. remove it disabling from the extensions page 4. the user reamins visible into the groups from the cti https://github.com/nethesis/nethvoice-wizard-restapi/pull/56
+- [x] devices page: groups select goes down the footer (add padding-bottom to wizard-pf-contents)
 
 
 ***
