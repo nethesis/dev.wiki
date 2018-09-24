@@ -1,3 +1,5 @@
+- [ ] permissions: better pemissions descriptions
+    - hangup, pickup, transfer, advanced phone into "Presence Panel" macro permission
 - [ ] permissions: from the profile page of the wizard, the following permissions have to be removed:
     - "SMS" & "Operato Panel" from the "Settings" macro permission
     - "Advanced SMS" from the "CDR" macro permission
