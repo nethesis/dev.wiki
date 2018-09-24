@@ -2,9 +2,9 @@
 https://github.com/nethesis/dev/issues/5460
 - [ ] IVR choices are not stored in DB to queue/inbound report
 https://github.com/nethesis/dev/issues/5461
-- [ ] fix lookup when incoming caller ID has international prefix https://github.com/nethesis/dev/issues/5463
-- [ ] Inbound report shows name /company, on NethVoice they are in different fields https://github.com/nethesis/dev/issues/5464
-- [ ] Hotel: clean code is not shown in feature code page https://github.com/nethesis/dev/issues/5462
+- [X] fix lookup when incoming caller ID has international prefix https://github.com/nethesis/dev/issues/5463
+- [X] Inbound report shows name /company, on NethVoice they are in different fields https://github.com/nethesis/dev/issues/5464
+- [X] Hotel: clean code is not shown in feature code page https://github.com/nethesis/dev/issues/5462
 - [ ] Hotel: better login/landing https://partner.nethesis.it/t/nethhotel-14-quali-esperienze-avete-avuto-su-nuovi-impianti/226/8
 - [ ] Add in feature_general and feature code page (like previous version) missing parameters: 
 
