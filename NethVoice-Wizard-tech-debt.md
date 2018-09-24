@@ -1,3 +1,4 @@
+- [ ] users: add delete users function if user provider is local.
 - [ ] Configuration page: add a filter to show only the devices of the selected user
 - [ ] Configuration page: add a button to start provisioning only of devices of the selected user
 - [ ] i18n: add spanish translation
