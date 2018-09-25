@@ -1,3 +1,9 @@
+- [ ] permissions: better pemissions descriptions
+    - hangup, pickup, transfer, advanced phone into "Presence Panel" macro permission
+    - check all the others
+- [ ] permissions: from the profile page of the wizard, the following permissions have to be removed:
+    - "SMS" & "Operato Panel" from the "Settings" macro permission
+    - "Advanced SMS" from the "CDR" macro permission
 - [ ] users: add delete users function if user provider is local.
 - [ ] Configuration page: add a filter to show only the devices of the selected user
 - [ ] Configuration page: add a button to start provisioning only of devices of the selected user
