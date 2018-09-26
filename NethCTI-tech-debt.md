@@ -1,3 +1,4 @@
+- [ ] qmanager summary: agent status in queue doesn't updates correctly 
 - [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work)
 - [x] **queues: waiting and connected call list is limited at 20 as maximum limit: other calls are not showed**
 - [x] queues: user does not view the pause reason of other agents
