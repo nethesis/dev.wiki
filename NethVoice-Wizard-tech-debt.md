@@ -1,3 +1,4 @@
+- [ ] outbound number on bulk extension doesn't show first 0 of telephone number
 - [ ] permissions: better pemissions descriptions
     - hangup, pickup, transfer, advanced phone into "Presence Panel" macro permission
     - check all the others
