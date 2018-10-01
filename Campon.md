@@ -7,4 +7,4 @@ The module in case of no answer will periodically try to call the recipient if t
 
 General parameters: maximum number of manageable requests.
 
-* Control of extension being free is possible with a cron job or a check in every hangup for example 
+(*) Control of extension being free is possible with a cron job or a check in every hangup for example 
