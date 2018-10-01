@@ -8,9 +8,9 @@
 - [x] presence: during reload, the set of possible presence (top right icon) is not updated (for example adding a voicemail to the user)
 - [ ] (**seb**) call: call management box does not appear when:
     1. ~spy a call~
-    2. call for example "7777" that test an inbound route
+    2. ~call for example "7777" that test an inbound route~
     3. Outbound route with password
-    4. call a queue
+    4. ~call a queue~
     5. call a conference
 - [ ] call: if the caller/called has not a name, the number is shown twice
 - [ ] call management box: give more prominence to "transfer" button ? (Bigger ?)
