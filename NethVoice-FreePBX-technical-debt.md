@@ -1,3 +1,10 @@
+- [ ] Campon doesn't work in Asterisk 13, it is possible to solve with a module to be used as a busy destination on extensions that replicates the functionality
+- [ ] add favicon
+- [ ] Italian translation
+- [ ] NethVoice home for FreePBX: make it more user-friendly with a image and link to the manual page
+- [ ] EPM: selected time zone is wrong
+
+
 - [X] context intra-company to add in extension_custom for Intra-company trunk
 https://github.com/nethesis/dev/issues/5460
 - [X] IVR choices are not stored in DB to queue/inbound report
@@ -17,10 +24,6 @@ https://github.com/nethesis/dev/issues/5461
      - [X] atxferloopdelay
 
      - [X] atxfercallbackretries
-
-- [ ] Campon doesn't work in Asterisk 13, it is possible to solve with a module to be used as a busy destination on extensions that replicates the functionality
-
-
 - [x] Endpoint Manager: fix save function https://github.com/nethesis/dev/issues/5289
 - [x] Endpoint Manager: drop down menu doesn't show the real value of fields https://github.com/nethesis/dev/issues/5289
 - [x] Asterisk full log:  rotation doesn't work https://github.com/NethServer/dev/issues/5411
