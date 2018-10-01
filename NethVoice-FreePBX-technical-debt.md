@@ -1,5 +1,5 @@
 - [ ] Campon doesn't work in Asterisk 13, it is possible to solve with a module to be used as a busy destination on extensions that replicates the functionality
-* 
+
 - [ ] add favicon: FreepBX hasn't a favicon
 - [ ] Italian translation for FreePBX and its modules
 - [ ] NethVoice home for FreePBX: at this moment on FreePBX home page there is only "NethVoice
