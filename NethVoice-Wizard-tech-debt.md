@@ -5,13 +5,13 @@
 - [ ] permissions: from the profile page of the wizard, the following permissions have to be removed:
     - "SMS" & "Operato Panel" from the "Settings" macro permission
     - "Advanced SMS" from the "CDR" macro permission
+- [ ] Remove Legacy/UC: just use internal/external user providers
 - [ ] users: add delete users function if user provider is local.
 - [ ] Configuration page: add a filter to show only the devices of the selected user
 - [ ] Configuration page: add a button to start provisioning only of devices of the selected user
 - [ ] i18n: add spanish translation
 - [ ] trunks-physical: show configured gateways even before starting the network scan
 - [ ] change menu voice from settings to password (or add here some other settings )From [Projetc Card](https://github.com/nethesis/dev/projects/1#card-6159134)
-- [ ] Remove Legacy/UC: just use internal/external user providers
 - [ ] add user and import from csv isn't shown if mode is UC but user provider is installed locally. 
 - [ ] If user provider isn't installed and remote isn't configured, ask to install (like old legacy)
 - [ ] add an example CSV file download or an explanation
