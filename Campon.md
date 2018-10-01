@@ -1,4 +1,4 @@
-Create a module that should be used in busy and non-responsive extensions.
+Create a module that should be used in busy and no-answer extensions.
 
 The module in case of busy can check* when the extension is free and then if the caller is free to establish the communication attempt (parameters to manage control timeout, different ringtones, called/calling prefix, notification announcement).
 
