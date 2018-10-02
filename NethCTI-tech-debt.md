@@ -6,12 +6,11 @@
 - [ ] queues: there is a sporadic bug. In some occasion queues disappears from the user that belong to the queues. In the server the log file /etc/nethcti/ast_objects.json contains the right configuration, for example extension 209 belong to queue 401, but the user francesco associated with 209 does not see the queue in the cti client. Probably some logout event from the queue remove the agent and then it does not receive the next event of login. The problem must be investigated to try to find a method to reproduce it. It can be very useful to have a console into the server to inspect the data at runtime and to have some sort of event history.
 - [ ] webrtc: update janus https://goo.gl/yWgDbq
 - [x] presence: during reload, the set of possible presence (top right icon) is not updated (for example adding a voicemail to the user)
-- [ ] (**seb**) call: call management box does not appear when:
+- [x] (**seb**) call: call management box does not appear when:
     1. ~spy a call~
     2. ~call for example "7777" that test an inbound route~
-    3. Outbound route with password
-    4. ~call a queue~
-    5. ~call a conference~
+    3. ~call a queue~
+    4. ~call a conference~
 - [ ] (**seb**) call: if the caller/called has not a name, the number is shown twice
 - [ ] (**seb**) call management box: give more prominence to "transfer" button ? (Bigger ?)
 - [ ] db: wrong query for "identity" customer card (nethcti3.customer_card). It is ```select * from phonebook where homephone like '%' or workphone like '%$NUMBER' or cellphone like '%$NUMBER' or fax like '%$NUMBER'```. Fix homephone search. to be ```where homephone like '%$NUMBER'```
