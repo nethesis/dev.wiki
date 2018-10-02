@@ -1,8 +1,8 @@
 - [ ] ~~Campon doesn't work in Asterisk 13, it is possible to solve with a module to be used as a busy destination on extensions that replicates the functionality
 https://github.com/nethesis/dev/wiki/Campon~~ Remove campon https://github.com/nethesis/dev/issues/5480
 
-- [ ] add favicon: FreepBX hasn't a favicon
-- [ ] Italian translation for FreePBX and its modules
+- [X] add favicon: FreepBX hasn't a favicon https://github.com/nethesis/dev/issues/5479
+- [ ] Italian translation for FreePBX and its modules https://github.com/nethesis/dev/issues/5481
 - [ ] NethVoice home for FreePBX: at this moment on FreePBX home page there is only "NethVoice
 Configurazioni avanzate" title and a link to the wizard page, make it more user-friendly with an image and also a link to the manual page
 - [ ] EPM: selected time zone is wrong in EPM Advanced Setting page
