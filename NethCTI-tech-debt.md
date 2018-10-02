@@ -6,7 +6,7 @@
 - [ ] queues: there is a sporadic bug. In some occasion queues disappears from the user that belong to the queues. In the server the log file /etc/nethcti/ast_objects.json contains the right configuration, for example extension 209 belong to queue 401, but the user francesco associated with 209 does not see the queue in the cti client. Probably some logout event from the queue remove the agent and then it does not receive the next event of login. The problem must be investigated to try to find a method to reproduce it. It can be very useful to have a console into the server to inspect the data at runtime and to have some sort of event history.
 - [ ] webrtc: update janus https://goo.gl/yWgDbq
 - [x] presence: during reload, the set of possible presence (top right icon) is not updated (for example adding a voicemail to the user)
-- [x] (**seb**) call: call management box does not appear when:
+- [x] call: call management box does not appear when:
     1. ~spy a call~
     2. ~call for example "7777" that test an inbound route~
     3. ~call a queue~
