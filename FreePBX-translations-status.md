@@ -70,10 +70,10 @@ Following modules still needs translation on Weblate https://wiki.freepbx.org/di
 - [ ] dahdichandids
 - [ ] daynight
 - [ ] iaxsettings
-- [ ] inboundlookup
+- [X] inboundlookup
 - [ ] keylock
 - [ ] manager
-- [ ] outboundlookup
+- [X] outboundlookup
 - [ ] outroutemsg
 - [ ] parking
 - [ ] queuemetrics
