@@ -11,7 +11,7 @@
     2. ~call for example "7777" that test an inbound route~
     3. ~call a queue~
     4. call a conference
-- [x] call operator pannel: if the caller/called has not a name, the number is shown twice
+- [x] call operator panel: if the caller/called has not a name, the number is shown twice
 - [x] call management box: give more prominence to "transfer" button ? (Bigger ?)
 - [ ] db: wrong query for "identity" customer card (nethcti3.customer_card). It is ```select * from phonebook where homephone like '%' or workphone like '%$NUMBER' or cellphone like '%$NUMBER' or fax like '%$NUMBER'```. Fix homephone search. to be ```where homephone like '%$NUMBER'```
 - [ ] notification: on osx clicking on desktop pop of incoming call, open chrome giving focus to the last opened tab. Investigate if it is possible to open chrome giving focus to cti tab (try it even on windows and linux). Facebook open chrome on its tab
