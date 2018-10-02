@@ -1,5 +1,5 @@
-- [ ] Campon doesn't work in Asterisk 13, it is possible to solve with a module to be used as a busy destination on extensions that replicates the functionality
-https://github.com/nethesis/dev/wiki/Campon
+- [ ] ~~Campon doesn't work in Asterisk 13, it is possible to solve with a module to be used as a busy destination on extensions that replicates the functionality
+https://github.com/nethesis/dev/wiki/Campon~~ Remove campon https://github.com/nethesis/dev/issues/5480
 
 - [ ] add favicon: FreepBX hasn't a favicon
 - [ ] Italian translation for FreePBX and its modules
