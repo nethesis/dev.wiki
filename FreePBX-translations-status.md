@@ -50,36 +50,37 @@
 | vmblast | 13.0.8 | no translations |
 
 Following modules still needs translation on Weblate https://wiki.freepbx.org/display/FOP/Translating+FreePBX+with+Weblate)
-astmodules
-blacklist
-certman
-inboundlookup
-outboundlookup
-soundlang
-useruserman
-returnontransfer
-bulkdids
-calendar
-calendargroups
-daynight
-callrecording
-callback
-parking
-vmblast
-queueprio
-customcontexts
-dahdichandids
-customcontextsadmin
-bosssecretary
-setcid
-keylock
-cdr
-asteriskinfo
-cel
-advancedsettings
-iaxsettings
-manager
-arimanager
-sipsettings
-queuemetrics
-outroutemsg
+
+- [ ] advancedsettings
+- [ ] arimanager
+- [ ] asteriskinfo
+- [ ] astmodules
+- [ ] blacklist
+- [ ] bosssecretary
+- [ ] bulkdids
+- [ ] calendar
+- [ ] calendargroups
+- [ ] callback
+- [ ] callrecording
+- [ ] cdr
+- [ ] cel
+- [ ] certman
+- [ ] customcontexts
+- [ ] customcontextsadmin
+- [ ] dahdichandids
+- [ ] daynight
+- [ ] iaxsettings
+- [ ] inboundlookup
+- [ ] keylock
+- [ ] manager
+- [ ] outboundlookup
+- [ ] outroutemsg
+- [ ] parking
+- [ ] queuemetrics
+- [ ] queueprio
+- [ ] returnontransfer
+- [ ] setcid
+- [ ] sipsettings
+- [ ] soundlang
+- [ ] useruserman
+- [ ] vmblast
