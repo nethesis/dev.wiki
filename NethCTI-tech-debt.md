@@ -36,3 +36,4 @@
 - [ ] history: improve performance, the search is slow (database indexes?) (cri)
 - [ ] speeddial: change to add a speed dial from the operator panel
 - [ ] phonebook: add more specific source info to results that come from "centralized" phonebook. A tooltip already appears mouse-overing on "cloud" icon, showing "Source: Centralized". It becomes "Source: Centralized (WebTop)" for example. This more specific source info is taken from "type" column of the results.
+- [ ] call management box does not appear when: Outbound route with password
