@@ -1,4 +1,4 @@
-1 [ ] qmanager: add scroll to calls tables as in queues 
+- 1 [ ] qmanager: add scroll to calls tables as in queues 
 - [ ] qmanager summary: agent status in queue doesn't updates correctly 
 - [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work)
 - [x] **queues: waiting and connected call list is limited at 20 as maximum limit: other calls are not showed**
