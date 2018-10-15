@@ -1,3 +1,5 @@
+- [ ] webRTC client: if the webRTC client is deselected, unregister it.
+- [ ] opanel: show cellphone number if a user has configured it.
 - [ ] permissions: add message alert in main tabs with permission turned off
 - [ ] qmanager: add scroll to calls tables as in queues 
 - [ ] qmanager summary: agent status in queue doesn't updates correctly 
