@@ -1,3 +1,4 @@
+- [ ] Scan and Play app: only uppercase mac addresses are accepted. Fix it accepting upper and lower case mac
 - [x] ~db: wrong query for "identity" customer card (nethcti3.customer_card). It is ```select * from phonebook where homephone like '%' or workphone like '%$NUMBER' or cellphone like '%$NUMBER' or fax like '%$NUMBER'```. Fix homephone search. to be ```where homephone like '%$NUMBER'```~ (it is already ```where homephone like '%$NUMBER'```)
 - [x] outbound number on bulk extension doesn't show first 0 of telephone number
 - [ ] permissions: better pemissions descriptions
