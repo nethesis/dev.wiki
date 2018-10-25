@@ -1,3 +1,4 @@
+- [ ] retrieve_conf on nethserver event user-modify (if I change full name of an user, I want it changed on CTI)
 - [X] ~~Campon doesn't work in Asterisk 13, it is possible to solve with a module to be used as a busy destination on extensions that replicates the functionality
 https://github.com/nethesis/dev/wiki/Campon~~ Remove campon https://github.com/nethesis/dev/issues/5480
 
