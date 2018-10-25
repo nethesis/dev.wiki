@@ -1,3 +1,4 @@
+- [ ] off hour: different time format (day/month <-> month/day) in modify windows
 - [ ] webRTC client: if the webRTC client is deselected, unregister it.
 - [ ] opanel: show cellphone number if a user has configured it.
 - [ ] permissions: add message alert in main tabs with permission turned off
