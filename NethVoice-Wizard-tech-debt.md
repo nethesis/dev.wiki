@@ -21,6 +21,9 @@
 - [ ] add an example CSV file download or an explanation
 - [ ] select a default profile in wizard profiles page  to add automatically to users
 - [ ] set IT as default language and download it automatically
+- [ ] change extension creation defaults:
+    MWI Subscription Type -> Unsolicited
+    Mailbox -> EXTENSION@default
 - [X] CTI GROUPS: once a user has been removed, he remains into the groups where he was added. Step to reproduce: 1. create & configure a user 2. add it to a group 3. remove it disabling from the extensions page 4. the user reamins visible into the groups from the cti https://github.com/nethesis/nethvoice-wizard-restapi/pull/56
 - [x] devices page: groups select goes down the footer (add padding-bottom to wizard-pf-contents)
 
