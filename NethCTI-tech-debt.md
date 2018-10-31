@@ -1,3 +1,4 @@
+- [ ] rest api: add a timeout for each request
 - [ ] off hour: different time format (day/month <-> month/day) in modify windows
 - [ ] webRTC client: if the webRTC client is deselected, unregister it.
 - [ ] opanel: show cellphone number if a user has configured it.
