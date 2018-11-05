@@ -1,3 +1,4 @@
+- [ ] Announcement + Voicemail not translate in offhour destination menu.
 - [ ] janus: update client library
 - [ ] rest api: add a timeout for each request
 - [ ] off hour: different time format (day/month <-> month/day) in modify windows
