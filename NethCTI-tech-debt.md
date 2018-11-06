@@ -1,4 +1,4 @@
-- [ ] Give feedback on call fail because of lack of a headset
+- [ ] Give feedback on call fail because of lack of headset
 - [ ] Announcement + Voicemail not translate in offhour destination menu.
 - [ ] janus: update client library
 - [ ] rest api: add a timeout for each request
