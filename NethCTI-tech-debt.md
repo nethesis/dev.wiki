@@ -1,3 +1,4 @@
+- [ ] last call box: number of outgoing call is not associated to phonebook name, at least the one made in the phonebbok tab.
 - [ ] Give feedback on call button click (call fail) because of lack of headset
 - [ ] Announcement + Voicemail not translate in offhour destination menu.
 - [ ] janus: update client library
