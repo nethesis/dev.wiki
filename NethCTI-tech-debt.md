@@ -23,6 +23,7 @@
    
 ## Improvements
 
+- [ ] Phonebook: add a third search filter, filtering for both name and agency
 - [ ] server: log as a warning message the removing of audio message used for offhour service (it could be useful to know who have deleted an audio message)
 - [ ] queue: add custom pause reason for agents
 - [ ] personal history: for each entry add the destination (group or queue or direct) (cri)
