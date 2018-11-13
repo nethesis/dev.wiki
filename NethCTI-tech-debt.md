@@ -1,3 +1,5 @@
+- [ ] Phonebook: add a third search filter, filtering for both name and agency
+- [ ] History: add form to sum search results calls duration within a certain limit
 - [ ] History: fix search input forms graphics (remove search icon from text input and increase search btn dimensions)
 - [ ] History: the search does not work with name or company
 - [ ] Offhour: fix day/month reversal error on modify
