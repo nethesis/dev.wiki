@@ -1,4 +1,4 @@
-- [ ] History: add form to sum search results calls duration within a certain limit
+- [ ] Phonebook: add a third search filter, filtering for both name and agency
 - [ ] History: fix search input forms graphics (remove search icon from text input and increase search btn dimensions)
 - [ ] History: the search does not work with name or company
 - [ ] last call box: number of outgoing call is not associated to phonebook name, at least the one made by click to call on phonebook tab.
@@ -23,7 +23,7 @@
    
 ## Improvements
 
-- [ ] Phonebook: add a third search filter, filtering for both name and agency
+- [ ] History: add form to sum search results calls duration within a certain limit
 - [ ] server: log as a warning message the removing of audio message used for offhour service (it could be useful to know who have deleted an audio message)
 - [ ] queue: add custom pause reason for agents
 - [ ] personal history: for each entry add the destination (group or queue or direct) (cri)
