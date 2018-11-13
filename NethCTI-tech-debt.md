@@ -2,7 +2,6 @@
 - [ ] History: add form to sum search results calls duration within a certain limit
 - [ ] History: fix search input forms graphics (remove search icon from text input and increase search btn dimensions)
 - [ ] History: the search does not work with name or company
-- [ ] Offhour: fix day/month reversal error on modify
 - [ ] last call box: number of outgoing call is not associated to phonebook name, at least the one made by click to call on phonebook tab.
 - [ ] Give feedback on call button click (call fail) because of lack of headset
 - [ ] Announcement + Voicemail not translate in offhour destination menu.
@@ -19,7 +18,6 @@
 - [ ] webrtc: update janus https://goo.gl/yWgDbq
 - [ ] personal history: I do not see the calls that I receive as a group member (cri)
 - [ ] history: add name for calls between extensions: if usual fields are empty, get clid column. In this case the content is ""Cancello" <301>" -> take only the name between ", also in last call on the right
-- [ ] History; searching by name or company doesn't work, there are no results
 - [ ] History: improve the view to hide "s" and "-" that appears in some scenarios
 
  ![](https://attachment.freshdesk.com/inline/attachment?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MzAzODczODE5MywiZG9tYWluIjoibmV0aGVzaXMuZnJlc2hkZXNrLmNvbSIsImFjY291bnRfaWQiOjIxNzM2fQ.XdX8lThH31oIgq3uUkWxcoa9dIvRQwj1TfOhCFDO7qc)
