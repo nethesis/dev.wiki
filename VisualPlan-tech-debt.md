@@ -1,3 +1,4 @@
+- [ ] tts: give feedback on errors
 - [ ] when a new time group is created, don't ask for name in time condition but use time group name
 - [ ] don't close dialogs when ESC key is pressed
 - [x] voicemail creation doesn't work
