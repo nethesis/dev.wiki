@@ -1,3 +1,6 @@
+- [ ] History: fix search input forms graphics (remove search icon from text input and increase search btn dimensions)
+- [ ] History: the search does not work with name or company
+- [ ] Offhour: fix day/month reversal error on modify
 - [ ] last call box: number of outgoing call is not associated to phonebook name, at least the one made by click to call on phonebook tab.
 - [ ] Give feedback on call button click (call fail) because of lack of headset
 - [ ] Announcement + Voicemail not translate in offhour destination menu.
