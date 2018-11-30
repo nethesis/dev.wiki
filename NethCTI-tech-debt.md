@@ -1,3 +1,4 @@
+- [ ] Modifying a private contact, the default flag is on public.
 - [ ] Phonebook: add a third search filter, filtering for both name and agency
 - [ ] History: fix search input forms graphics (remove search icon from text input and increase search btn dimensions)
 - [ ] History: the search does not work with name or company
