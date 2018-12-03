@@ -7,7 +7,7 @@
 - [ ] Give feedback on call button click (call fail) because of lack of headset
 - [ ] Announcement + Voicemail not translate in offhour destination menu.
 - [ ] janus: update client library
-- [ ] rest api: add a timeout for each request
+- [...] rest api: add a timeout for each request (ALEP)
 - [ ] off hour: different time format (day/month <-> month/day) in modify windows
 - [ ] webRTC client: if the webRTC client is deselected, unregister it.
 - [ ] opanel: show cellphone number if a user has configured it.
