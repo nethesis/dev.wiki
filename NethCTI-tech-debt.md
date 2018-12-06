@@ -7,7 +7,6 @@
 - [ ] last call box: number of outgoing call is not associated to phonebook name, at least the one made by click to call on phonebook tab.
 - [ ] Give feedback on call button click (call fail) because of lack of headset
 - [ ] Announcement + Voicemail not translate in offhour destination menu.
-- [ ] off hour: different time format (day/month <-> month/day) in modify windows
 - [ ] webRTC client: if the webRTC client is deselected, unregister it.
 - [ ] permissions: add message alert in main tabs with permission turned off
 - [ ] qmanager: add scroll to calls tables as in queues 
