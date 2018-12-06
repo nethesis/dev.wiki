@@ -1,4 +1,5 @@
-  
+- [ ] opanel: show "transfer" action on incoming call on a user box, but only if the user has the advanced transfer permission
+- [ ] opanel: show cellphone number if a user has configured it.
 - [ ] Modifying a private contact, the default flag is on public.
 - [ ] Phonebook: add a third search filter, filtering for both name and agency
 - [ ] History: fix search input forms graphics (remove search icon from text input and increase search btn dimensions)
@@ -10,7 +11,6 @@
 - [...] rest api: add a timeout for each request (ALEP)
 - [ ] off hour: different time format (day/month <-> month/day) in modify windows
 - [ ] webRTC client: if the webRTC client is deselected, unregister it.
-- [ ] opanel: show cellphone number if a user has configured it.
 - [ ] permissions: add message alert in main tabs with permission turned off
 - [ ] qmanager: add scroll to calls tables as in queues 
 - [ ] qmanager summary: agent status in queue doesn't updates correctly 
