@@ -1,3 +1,4 @@
+- [ ] wizard: remove "Advanced SMS" permission
 - [ ] opanel: show "transfer" action on incoming call on a user box, but only if the user has the advanced transfer permission
 - [ ] opanel: show cellphone number if a user has configured it.
 - [ ] Modifying a private contact, the default flag is on public.
