@@ -8,7 +8,6 @@
 - [ ] qmanager: add scroll to calls tables as in queues 
 - [ ] qmanager summary: agent status in queue doesn't updates correctly 
 - [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work)
-- [ ] personal history: I do not see the calls that I receive as a group member (cri)
 - [ ] history: add name for calls between extensions: if usual fields are empty, get clid column. In this case the content is ""Cancello" <301>" -> take only the name between ", also in last call on the right
 - [ ] History: improve the view to hide "s" and "-" that appears in some scenarios
 
