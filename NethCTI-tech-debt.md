@@ -1,4 +1,3 @@
-- [ ] wizard: remove "Advanced SMS" permission
 - [ ] opanel: show "transfer" action on incoming call on a user box, but only if the user has the advanced transfer permission
 - [ ] opanel: show cellphone number if a user has configured it.
 - [ ] last call box: number of outgoing call is not associated to phonebook name, at least the one made by click to call on phonebook tab.
