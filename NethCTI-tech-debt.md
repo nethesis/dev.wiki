@@ -1,4 +1,3 @@
-- [ ] Announcement + Voicemail not translate in offhour destination menu.
 - [ ] webRTC client: if the webRTC client is deselected, unregister it.
 - [ ] permissions: add message alert in main tabs with permission turned off
 - [ ] qmanager: add scroll to calls tables as in queues 
