@@ -1,4 +1,4 @@
-- [ ] opanel: show "transfer" action on incoming call on a user box, but only if the user has the advanced transfer permission
+
 - [ ] opanel: show cellphone number if a user has configured it.
 - [ ] last call box: number of outgoing call is not associated to phonebook name, at least the one made by click to call on phonebook tab.
 - [ ] Announcement + Voicemail not translate in offhour destination menu.
@@ -13,12 +13,13 @@
    
 ## Improvements
 
-- [ ] History: add form to sum search results calls duration within a certain limit
-- [ ] server: log as a warning message the removing of audio message used for offhour service (it could be useful to know who have deleted an audio message)
-- [ ] queue: add custom pause reason for agents
-- [ ] personal history: for each entry add the destination (group or queue or direct) (cri)
-- [ ] switchboard history: for each entry add the description of a destination. E.g. 402 (Support Queue)
-- [ ] history: improve performance, the search is slow (database indexes?) (cri)
-- [ ] speeddial: change to add a speed dial from the operator panel
-- [ ] phonebook: add more specific source info to results that come from "centralized" phonebook. A tooltip already appears mouse-overing on "cloud" icon, showing "Source: Centralized". It becomes "Source: Centralized (WebTop)" for example. This more specific source info is taken from "type" column of the results.
-- [ ] call management box does not appear when: Outbound route with password
+- [ ] OPPANEL: show "transfer" action on incoming call on a user box, but only if the user has the advanced transfer permission
+- [ ] HISTORY: add form to sum search results calls duration within a certain limit
+- [ ] SERVER: log as a warning message the removing of audio message used for offhour service (it could be useful to know who have deleted an audio message)
+- [ ] QUEUE: add custom pause reason for agents
+- [ ] PERSONAL HISTORY: for each entry add the destination (group or queue or direct) (cri)
+- [ ] SWITCHBOARD HISTORY: for each entry add the description of a destination. E.g. 402 (Support Queue)
+- [ ] HISTORY: improve performance, the search is slow (database indexes?) (cri)
+- [ ] SPEEDDIAL: change to add a speed dial from the operator panel
+- [ ] PHONEBOOK: add more specific source info to results that come from "centralized" phonebook. A tooltip already appears mouse-overing on "cloud" icon, showing "Source: Centralized". It becomes "Source: Centralized (WebTop)" for example. This more specific source info is taken from "type" column of the results.
+- [ ] CALL MGMT BOX does not appear when: Outbound route with password
