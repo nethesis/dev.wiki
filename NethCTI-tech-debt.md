@@ -1,6 +1,3 @@
-
-
-- [ ] last call box: number of outgoing call is not associated to phonebook name, at least the one made by click to call on phonebook tab.
 - [ ] Announcement + Voicemail not translate in offhour destination menu.
 - [ ] webRTC client: if the webRTC client is deselected, unregister it.
 - [ ] permissions: add message alert in main tabs with permission turned off
