@@ -2,7 +2,6 @@
 - [ ] permissions: add message alert in main tabs with permission turned off
 - [ ] qmanager: add scroll to calls tables as in queues 
 - [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work)
-- [ ] ~history: add name for calls between extensions: if usual fields are empty, get clid column. In this case the content is ""Cancello" <301>" -> take only the name between ", also in last call on the right~ It is already managed: the problem is that the info is not present into the cdr !
 - [ ] History: improve the view to hide "s" and "-" that appears in some scenarios
 
  ![](https://attachment.freshdesk.com/inline/attachment?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MzAzODczODE5MywiZG9tYWluIjoibmV0aGVzaXMuZnJlc2hkZXNrLmNvbSIsImFjY291bnRfaWQiOjIxNzM2fQ.XdX8lThH31oIgq3uUkWxcoa9dIvRQwj1TfOhCFDO7qc)
