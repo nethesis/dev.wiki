@@ -1,5 +1,5 @@
 
-- [ ] opanel: show cellphone number if a user has configured it.
+
 - [ ] last call box: number of outgoing call is not associated to phonebook name, at least the one made by click to call on phonebook tab.
 - [ ] Announcement + Voicemail not translate in offhour destination menu.
 - [ ] webRTC client: if the webRTC client is deselected, unregister it.
@@ -13,6 +13,7 @@
    
 ## Improvements
 
+- [ ] OPPANEL: show cellphone number if a user has configured it.
 - [ ] OPPANEL: show "transfer" action on incoming call on a user box, but only if the user has the advanced transfer permission
 - [ ] HISTORY: add form to sum search results calls duration within a certain limit
 - [ ] SERVER: log as a warning message the removing of audio message used for offhour service (it could be useful to know who have deleted an audio message)
