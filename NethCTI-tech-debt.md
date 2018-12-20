@@ -2,6 +2,7 @@
 - [ ] permissions: add message alert in main tabs with permission turned off
 - [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work)
 - [ ] History: improve the view to hide "s" and "-" that appears in some scenarios
+- [ ] CALL MGMT BOX does not appear when: Outbound route with password
 
    
 ## Improvements
@@ -15,4 +16,3 @@
 - [ ] SWITCHBOARD HISTORY: for each entry add the description of a destination. E.g. 402 (Support Queue)
 - [ ] SPEEDDIAL: change to add a speed dial from the operator panel
 - [ ] PHONEBOOK: add more specific source info to results that come from "centralized" phonebook. A tooltip already appears mouse-overing on "cloud" icon, showing "Source: Centralized". It becomes "Source: Centralized (WebTop)" for example. This more specific source info is taken from "type" column of the results.
-- [ ] CALL MGMT BOX does not appear when: Outbound route with password
