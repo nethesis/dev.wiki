@@ -3,7 +3,6 @@
 - [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work)
 - [ ] History: improve the view to hide "s" and "-" that appears in some scenarios
 
- ![](https://attachment.freshdesk.com/inline/attachment?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MzAzODczODE5MywiZG9tYWluIjoibmV0aGVzaXMuZnJlc2hkZXNrLmNvbSIsImFjY291bnRfaWQiOjIxNzM2fQ.XdX8lThH31oIgq3uUkWxcoa9dIvRQwj1TfOhCFDO7qc)
    
 ## Improvements
 
