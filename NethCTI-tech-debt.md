@@ -13,7 +13,6 @@
 - [ ] QUEUE: add custom pause reason for agents
 - [ ] PERSONAL HISTORY: for each entry add the destination (group or queue or direct) (cri)
 - [ ] SWITCHBOARD HISTORY: for each entry add the description of a destination. E.g. 402 (Support Queue)
-- [ ] HISTORY: improve performance, the search is slow (database indexes?) (cri)
 - [ ] SPEEDDIAL: change to add a speed dial from the operator panel
 - [ ] PHONEBOOK: add more specific source info to results that come from "centralized" phonebook. A tooltip already appears mouse-overing on "cloud" icon, showing "Source: Centralized". It becomes "Source: Centralized (WebTop)" for example. This more specific source info is taken from "type" column of the results.
 - [ ] CALL MGMT BOX does not appear when: Outbound route with password
