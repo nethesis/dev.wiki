@@ -1,6 +1,5 @@
 - [ ] webRTC client: if the webRTC client is deselected, unregister it.
 - [ ] permissions: add message alert in main tabs with permission turned off
-- [ ] qmanager: add scroll to calls tables as in queues 
 - [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work)
 - [ ] History: improve the view to hide "s" and "-" that appears in some scenarios
 
