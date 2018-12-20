@@ -1,4 +1,3 @@
-- [ ] permissions: add message alert in main tabs with permission turned off
 - [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work)
 - [ ] History: improve the view to hide "s" and "-" that appears in some scenarios
 - [ ] CALL MGMT BOX does not appear when: Outbound route with password
