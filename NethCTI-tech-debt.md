@@ -1,4 +1,3 @@
-- [ ] provisioning: manage user/pwd changing from freepbx phone templates. It must reports the credentials also in /etc/nethcti/users.json (otherwise automatic c2c does not work) (created here https://github.com/nethesis/dev/issues/5487)
 - [ ] History: improve the view to hide "s" and "-" that appears in some scenarios
 - [ ] CALL MGMT BOX does not appear when: Outbound route with password
 
