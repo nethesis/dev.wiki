@@ -2,7 +2,6 @@
 - [ ] "Users->Extensions" page: add a user counter (it is useful to know how many users are present into the list)
 - [ ] Video Sources: a space in the name makes save function fails
 - [ ] Scan and Play app: only uppercase mac addresses are accepted. Fix it accepting upper and lower case mac
-- [x] outbound number on bulk extension doesn't show first 0 of telephone number
 - [ ] permissions: better pemissions descriptions
     - hangup, pickup, transfer, advanced phone into "Presence Panel" macro permission
     - check all the others
