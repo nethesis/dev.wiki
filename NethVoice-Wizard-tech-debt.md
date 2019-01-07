@@ -1,4 +1,4 @@
-- [ ] Add search box 
+- [ ] Add search box: the purpose is to insert a "word" to find a menu item (freepbx style)
 - [ ] "Users->Extensions" page: add a user counter (it is useful to know how many users are present into the list)
 - [ ] Video Sources: a space in the name makes save function fails
 - [ ] Scan and Play app: only uppercase mac addresses are accepted. Fix it accepting upper and lower case mac
