@@ -9,3 +9,4 @@
 - [ ] Queues after save priority disappears in the first textarea
 - [ ] remove < > symbols from allowed symbols so on create call return not allowed everywhere
 - [ ] If visualplan element has a big height (like a queue with a lot of members) others elements may be putted over it when elements are drawn 
+- [ ] adding a new route with same number as an other that already exists, overwrite the old one. Display a warning or an error
