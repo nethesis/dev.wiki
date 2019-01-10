@@ -1,3 +1,4 @@
+- [ ] give feedback if I put a number that just exists in an incoming route
 - [ ] queue and ring-group: suggest free extension
 - [ ] tts: give feedback on errors
 - [ ] when a new time group is created, don't ask for name in time condition but use time group name
