@@ -2,7 +2,7 @@
 1. [QManager](#toc_1)  
 1. [STEP 1 - Queue tab functionalities (one for each queues)](#toc_2) (to complete...)
 1. [STEP 2 - Realtime tab functionalities](#toc_3) (to complete...)
-1. [STEP 3 - Summary tab functionalities](#toc_4) (19lug-2ago)
+1. [STEP 3 - Summary tab functionalities](#toc_4) (completed)
 1. [Lost Call tab](#toc_5)  
 1. [Dashboard tab](#toc_6)  
 
