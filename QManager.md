@@ -5,7 +5,7 @@
 1. [STEP 3 - Summary tab functionalities](#toc_4) (completed)
 1. [Lost Call tab](#toc_5)  
 1. [Dashboard tab](#toc_6)  
-1. [Queue view] (#toc_7)
+1. [Queue waiting list] (#toc_7)
 --- 
 
 
@@ -205,3 +205,8 @@ The dashboard has also some "commercial" data:
 - graphs to show call center data (call distribution, call outcome, agent distribution)
 - top 10 agents with high employment
 - ...
+
+
+## Queue Waiting list:
+
+Queue waiting list to show in a big monitor
