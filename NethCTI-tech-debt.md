@@ -10,4 +10,3 @@
 - [ ] PERSONAL HISTORY: for each entry add the destination (group or queue or direct) (cri)
 - [ ] SWITCHBOARD HISTORY: for each entry add the description of a destination. E.g. 402 (Support Queue)
 - [ ] SPEEDDIAL: change to add a speed dial from the operator panel
-- [ ] PHONEBOOK: add more specific source info to results that come from "centralized" phonebook. A tooltip already appears mouse-overing on "cloud" icon, showing "Source: Centralized". It becomes "Source: Centralized (WebTop)" for example. This more specific source info is taken from "type" column of the results.
