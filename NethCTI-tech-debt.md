@@ -4,7 +4,6 @@
    
 ## Improvements
 
-- [ ] OPPANEL: show cellphone number if a user has configured it.
 - [ ] OPPANEL: show "transfer" action on incoming call on a user box, but only if the user has the advanced transfer permission
 - [ ] HISTORY: add form to sum search results calls duration within a certain limit
 - [ ] SERVER: log as a warning message the removing of audio message used for offhour service (it could be useful to know who have deleted an audio message)
