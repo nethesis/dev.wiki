@@ -1,4 +1,3 @@
-- [ ] History: improve the view to hide "s" and "-" that appears in some scenarios
 - [ ] CALL MGMT BOX does not appear when: Outbound route with password
 
    
@@ -9,4 +8,3 @@
 - [ ] QUEUE: add custom pause reason for agents
 - [ ] PERSONAL HISTORY: for each entry add the destination (group or queue or direct) (cri)
 - [ ] SWITCHBOARD HISTORY: for each entry add the description of a destination. E.g. 402 (Support Queue)
-- [ ] SPEEDDIAL: change to add a speed dial from the operator panel
