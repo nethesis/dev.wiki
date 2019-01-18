@@ -6,7 +6,6 @@
 
 - [ ] OPPANEL: show "transfer" action on incoming call on a user box, but only if the user has the advanced transfer permission
 - [ ] HISTORY: add form to sum search results calls duration within a certain limit
-- [ ] SERVER: log as a warning message the removing of audio message used for offhour service (it could be useful to know who have deleted an audio message)
 - [ ] QUEUE: add custom pause reason for agents
 - [ ] PERSONAL HISTORY: for each entry add the destination (group or queue or direct) (cri)
 - [ ] SWITCHBOARD HISTORY: for each entry add the description of a destination. E.g. 402 (Support Queue)
