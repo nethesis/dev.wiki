@@ -12,3 +12,4 @@ Funzionalità:
 - registrazione audio e video degli eventi, con possibilità di rendere la registrazione disponibile in formati standard  
 - chat 1:1 e tra tutti i partecipanti
 - inviti via email con evento calendario e link per accedere
+- integrazione con sistemi SIP?
