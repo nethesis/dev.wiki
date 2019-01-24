@@ -213,7 +213,7 @@ The dashboard has also some "commercial" data:
 Queue waiting list to show in a big monitor
 
 
-## Monitor of call on hold
+## Monitor of call on hold:
 
 Add in realtime tab and summery tab how much an agent puts on hold his calls 
 https://community.asterisk.org/t/detect-agent-on-call-or-on-hold-or-unreacheable/73042/7
