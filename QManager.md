@@ -6,6 +6,7 @@
 1. [Lost Call tab](#toc_5)  
 1. [Dashboard tab](#toc_6)  
 1. [Queue waiting list](#toc_7)
+1. [Monitor of call on hold](#toc_8)
 --- 
 
 
@@ -210,3 +211,9 @@ The dashboard has also some "commercial" data:
 ## Queue Waiting list:
 
 Queue waiting list to show in a big monitor
+
+
+# Monitor of call on hold
+
+Add in realtime tab and summery tab how much an agent puts on hold his calls 
+https://community.asterisk.org/t/detect-agent-on-call-or-on-hold-or-unreacheable/73042/7
