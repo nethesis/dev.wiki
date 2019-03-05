@@ -97,7 +97,6 @@ More info available at [packages.nethesis.it](https://github.com/nethesis/ansibl
 
 -----
 
-**Q.**  If a developer releases a packages inside inside `nethesis-upgrades`, when the package will be available to users as **automatic update**?
+**Q.**  If a developer releases a packages inside inside `nethesis-updates`, when the package will be available to users as **automatic update**?
 
-**A.** If explicitly copied inside `nethesis-updates` during Mondays, the update will be progressively available from Tuesday night. On Friday, all machines will be up to date.
-
+**A.** The update will be available from next day.
