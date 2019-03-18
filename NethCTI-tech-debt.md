@@ -1,6 +1,3 @@
-- [ ] CALL MGMT BOX does not appear when: Outbound route with password
-
-   
 ## Improvements
 
 - [ ] OPPANEL: show "transfer" action on incoming call on a user box, but only if the user has the advanced transfer permission
