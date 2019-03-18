@@ -8,8 +8,6 @@
 - [ ] permissions: from the profile page of the wizard, the following permissions have to be removed:
     - "SMS" & "Operato Panel" from the "Settings" macro permission
     - "Advanced SMS" from the "CDR" macro permission
-- [ ] Remove Legacy/UC: just use internal/external user providers
-- [ ] If user provider isn't installed and remote isn't configured, ask to install (like old legacy)
 - [ ] add user and import from csv isn't shown if mode is UC but user provider is installed locally. 
 - [ ] users: add delete users function if user provider is local.
 - [ ] i18n: add spanish translation
@@ -21,9 +19,6 @@
 - [ ] change extension creation defaults:
     MWI Subscription Type -> Unsolicited
     Mailbox -> EXTENSION@default
-- [X] CTI GROUPS: once a user has been removed, he remains into the groups where he was added. Step to reproduce: 1. create & configure a user 2. add it to a group 3. remove it disabling from the extensions page 4. the user reamins visible into the groups from the cti https://github.com/nethesis/nethvoice-wizard-restapi/pull/56
-- [x] devices page: groups select goes down the footer (add padding-bottom to wizard-pf-contents)
-
 
 ***
 Deleted
