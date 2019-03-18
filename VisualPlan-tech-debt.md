@@ -3,7 +3,6 @@
 - [ ] tts: give feedback on errors
 - [ ] when a new time group is created, don't ask for name in time condition but use time group name
 - [ ] don't close dialogs when ESC key is pressed
-- [x] voicemail creation doesn't work
 - [ ] queues invert agent timeout and max wait time default values
 - [ ] check elements doesn't modify other values but only those in the form 
 - [ ] CQR advanced link to freepbx doesn't appears
