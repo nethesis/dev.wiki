@@ -20,7 +20,4 @@
     MWI Subscription Type -> Unsolicited
     Mailbox -> EXTENSION@default
 
-***
-Deleted
-* ~Users -> Configurations: add warning/note if there are unprovisioned devices (not possible)~
 
