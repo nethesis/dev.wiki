@@ -11,8 +11,8 @@ NFR from Nethesis partner: if the request is not really interesting (*how is thi
 Interesting FR (*what does it mean 'interesting' here?): a new card is created inside the project board under the column "FR DA VALUTARE CON SONICLE".
 
 The PM schedules a periodic meeting with the development team (*which team? who is part of the team?*).
-Accepted NFR: the card is moved under "ACCETTATE (da pianificare)" column, waiting for a schedule
-Rejected NFR: the card is moved under the the "-- REJECT --" column
+- Accepted NFR: the card is moved under "ACCETTATE (da pianificare)" column, waiting for a schedule
+- Rejected NFR: the card is moved under the the "-- REJECT --" column
 
 Under the "IN ORDINE DI PRIORITA’" column, the cards are picked (*or copied?*) from "CARD ROADMAP" and "ACCETTATE (da pianificare)".
 
