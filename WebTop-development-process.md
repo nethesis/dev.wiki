@@ -9,7 +9,7 @@ NFR can be requested from a NethServer community member, from a Nethesis partner
 
 NFR from Nethesis partner: if the request is not really interesting (*how is this decision taken?*) the partner is requested to open a discussion inside [Nethesis partner forum](https://partner.nethesis.it/). The features will be evaluated on the generated interest.(*How this NFR is collected in the first place? From a helpdesk ticket?*)
 
-Interesting FR (*what does it mean 'interesting' here?*): a new card is created inside the project board under the column "FR DA VALUTARE CON SONICLE".
+Interesting FR (*what does it mean 'interesting' here?*): a new card is created inside the [project board](https://trello.com/b/4d1kk825/roadmap-webtop-5-2019) under the column "FR DA VALUTARE CON SONICLE".
 
 The PM schedules a periodic meeting with the development team (*which team? who is part of the team?*).
 - Accepted NFR: the card is moved under "ACCETTATE (da pianificare)" column, waiting for a schedule
