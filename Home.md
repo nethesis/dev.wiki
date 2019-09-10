@@ -4,7 +4,6 @@
 * [Release process](Release-process)
 * [Reporting bugs and tracking new features (Enterprise vs Community)](Reporting-bugs-and-tracking-new-features)
 * [New comers tutorial](New-comers-tutorial)
-* [Junior developer profile](Junior-developer-profile)
 
 ## Operations
 
@@ -13,10 +12,11 @@
 
 ## Development docs
 
-- [NethCTI-App-features](NethCTI-App-features)
-- [NethCTI-tech-debt](NethCTI-tech-debt)
-- [NethVoice-FreePBX-technical-debt](NethVoice-FreePBX-technical-debt)
-- [NethVoice-Wizard-tech-debt](NethVoice-Wizard-tech-debt)
+* [Sonicle-Nethesis WebTop development](WebTop-development-process)
+
+## Recruiting
+
+* [Junior developer profile](Junior-developer-profile)
 
 ## Infrastructure
 
