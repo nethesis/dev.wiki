@@ -23,4 +23,16 @@ When a NFR is planned inside a STEP, the developers (*who are the developers?*) 
 
 # Bugs 
 
+(*How a bug can be reported? Who is in charge of opening the issue?*)
+
+A bug should be filled inside Sonicle issue tracker.
+The following fields must be filled:
+
+- Affects Version
+- Steps to reproduce
+- Expected behavior
+- Actual behavior
+
+If available, attach to the issue screenshots and logs which can help to describe or reproduce the issue.
+
 
