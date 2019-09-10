@@ -1,7 +1,12 @@
-# Tools
-- Official Sonicle issue tracker is https://issues.sonicle.com.
-- Project Kanban (Italian): https://trello.com/b/4d1kk825/roadmap-webtop-5-2019. The board is private, please request access to the Project Manager (PM): Luca Gasparini
-- Nethesis partner forum: https://partner.nethesis.it/
+# Introduction
+
+This document describe the development process between Nethesis and Sonicle.
+Nethesis integrates WebTop, developed by Sonicle, inside NethServer.
+
+## Roles
+
+Project Manager (PM): Luca Gasparini
+Development Team: ...
 
 # New feature requests (NFR)
 
@@ -36,4 +41,17 @@ The following fields must be filled:
 
 If available, attach to the issue screenshots and logs which can help to describe or reproduce the issue.
 
+# Quality Assurance (QA)
 
+When a new testing release is ready (*what is a testing release? is it the output of a STEP?*) a new staging WAR is published inside the [staging area](https://www.sonicle.com/nethesis/webtop5/staging/).
+
+Sonicle announces the staging release by sending an email to the PM (*why not create a public ML or something similar?*).
+(*Suggestion: the PM announces the staging release inside the [team chat](https://mattermost.nethesis.it) creating a new thread with the WAR number. All problems will be reported under such thread*)
+
+
+# Tools
+
+- Official Sonicle issue tracker is https://issues.sonicle.com.
+- Project Kanban (Italian): https://trello.com/b/4d1kk825/roadmap-webtop-5-2019. The board is private, please request access to the Project Manager (PM): Luca Gasparini
+- Nethesis partner forum: https://partner.nethesis.it/
+- Team chat: https://mattermost.nethesis.it. The chat is private, access is reserved only to Nethesis and Sonicle employees.
