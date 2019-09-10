@@ -71,3 +71,4 @@ If tests fail, new issues will be created or old ones will be reopen (*why issue
 - Project Kanban (Italian): https://trello.com/b/4d1kk825/roadmap-webtop-5-2019. The board is private, please request access to the Project Manager (PM): Luca Gasparini
 - Nethesis partner forum: https://partner.nethesis.it/
 - Team chat: https://mattermost.nethesis.it. The chat is private, access is reserved only to Nethesis and Sonicle employees.
+- Sonicle source code: https://code.sonicle.com
