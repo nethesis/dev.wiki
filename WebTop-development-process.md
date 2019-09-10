@@ -1,3 +1,5 @@
+**This document is just a draft, a full review is required**
+
 # Introduction
 
 This document describe the development process between Nethesis and Sonicle.
