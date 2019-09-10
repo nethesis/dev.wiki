@@ -50,7 +50,7 @@ To obtain the list of modifications included in the last staging WAR see [this q
 Sonicle announces the staging release by sending an email to the PM (*why not create a public ML or something similar?*).
 (*Suggestion: the PM announces the staging release inside the [team chat](https://mattermost.nethesis.it) creating a new thread with the WAR number. All problems will be reported under such thread*)
 
-
+Staging release can be tested on a running NethServer using [this script](https://github.com/NethServer/nethserver-webtop5/blob/master/scripts/staging-deploy).
 
 # Tools
 
