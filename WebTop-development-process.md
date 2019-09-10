@@ -50,7 +50,18 @@ To obtain the list of modifications included in the last staging WAR see [this q
 Sonicle announces the staging release by sending an email to the PM (*why not create a public ML or something similar?*).
 (*Suggestion: the PM announces the staging release inside the [team chat](https://mattermost.nethesis.it) creating a new thread with the WAR number. All problems will be reported under such thread*)
 
-Staging release can be tested on a running NethServer using [this script](https://github.com/NethServer/nethserver-webtop5/blob/master/scripts/staging-deploy).
+Staging releases can be tested on a running NethServer using [this script](https://github.com/NethServer/nethserver-webtop5/blob/master/scripts/staging-deploy).
+
+At the end of the QA (*who is in charge of the QA?*), the PM report by mail the test results to Sonicle (*how can we make this info public?*).
+(*Suggestion: move the communication to the team chat or directly to the issue tracker*).
+
+If all tests are green, the development team (*should be Sonicle?*) executes the following steps:
+- it pushes everything to GitHub creating a new git tag like `wt-5.x.x`. (*Why everything is not already available? what is the source to be checked? Should we use Jira to pull the sources?*)
+- the new tag is added inside all issues in the "Release Version" field
+- release notes are published inside [the official doc](https://www.sonicle.com/docs/webtop5/release_notes.html)
+- the release is be announced to the PM using mail (*can we switch to a public address, ML or something else?*)
+
+If tests fail, new issues will be created or old ones will be reopen (*why issues are not closed after the QA?*).
 
 # Tools
 
