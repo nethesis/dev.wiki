@@ -17,7 +17,7 @@ Using a well-know process should help into:
 
 ## Sprint
 
-* Every sprint lasts for 2 work weeks (8 days)
+* Every sprint lasts for about 2 work weeks (8 days)
 
 * On Friday, the sprint can be paused and the developer can pick items from his own todo list, schedule activities with the support team, develop customization or even research on new topics.
  If customization activity can't be fit in a single day, the development must be part of a dedicated sprint.
