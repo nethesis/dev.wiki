@@ -5,8 +5,8 @@ Nethesis integrates WebTop, developed by Sonicle, inside NethServer.
 
 ## Roles
 
-Project Manager (PM): Luca Gasparini
-Development Team: ...
+- Project Manager (PM): Luca Gasparini
+- Development Team: ...
 
 # New feature requests (NFR)
 
