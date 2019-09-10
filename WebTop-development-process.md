@@ -1,12 +1,13 @@
 # Tools
 - Official Sonicle issue tracker is https://issues.sonicle.com.
 - Project Kanban (Italian): https://trello.com/b/4d1kk825/roadmap-webtop-5-2019. The board is private, please request access to the Project Manager (PM): Luca Gasparini
+- Nethesis partner forum: https://partner.nethesis.it/
 
 # New feature requests (NFR)
 
 NFR can be requested from a NethServer community member, from a Nethesis partner or from the PM himself.
 
-NFR from Nethesis partner: if the request is not really interesting (*how is this decision taken?*) the partner is requested to open a discussion inside https://partner.nethesis.it/. The features will be evaluated on the generated interest.(*How this NFR is collected in the first place? From a helpdesk ticket?*)
+NFR from Nethesis partner: if the request is not really interesting (*how is this decision taken?*) the partner is requested to open a discussion inside [Nethesis partner forum](https://partner.nethesis.it/). The features will be evaluated on the generated interest.(*How this NFR is collected in the first place? From a helpdesk ticket?*)
 
 Interesting FR (*what does it mean 'interesting' here?): a new card is created inside the project board under the column "FR DA VALUTARE CON SONICLE".
 
