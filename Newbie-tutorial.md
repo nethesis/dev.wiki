@@ -115,7 +115,6 @@ Align local branch to a the upstream one:
 ## Other useful commands
 
 * ``logrotate (-f)`` 
-* ``weekly-report (-w)``
 * ``sed -i s/<from>/<to>/g <dir>``
 * ``curl -v -x $(hostname):3128 <website>``
 * ``grep``
