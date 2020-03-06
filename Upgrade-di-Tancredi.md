@@ -34,10 +34,10 @@ Variante più a basso livello della precedente. Facile fare 1 e 3. Per 2 facile 
 
 ### c - cap_ rework
 
-Le variabili `cap_` hanno una natura diversa rispetto alle altre variabili: non sono parametri di provisioning e come tali non è necessario che siano sovrascritte dall'interfaccia. Quindi per assicurarci che siano sempre al valore di fabbrica
+Le variabili `cap_` hanno una natura diversa rispetto alle altre variabili: non sono parametri di provisioning e come tali non è necessario che siano sovrascritte dall'interfaccia. Quindi per assicurarci che siano sempre al valore di fabbrica l'interfaccia potrebbe avere cura di non scriverle mai. Inoltre
 
-- potrebbero essere lette da `ro_dir`, tramite API `version/original` (eventualmente da implementare anche su /defaults) e ignorate altrove, oppure
-- l'interfaccia potrebbe avere cura di non scriverle mai. Potremmo quindi implementare in Tancredi il merge dello scope tra `ro_dir` e `rw_dir` (se già non lo fa?), ossia che il valore di una variabile nello scope è letto prima da `ro_dir` e poi da `rw_dir`, l'ultimo che la definisce vince.
+- potrebbero essere lette dalla UI tramite API `version/original` (eventualmente da implementare anche su /defaults) ricadendo quindi e ignorate altrove, oppure
+- potremmo implementare in Tancredi il merge dello scope tra `ro_dir` e `rw_dir` (se già non lo fa?), ossia che il valore di una variabile nello scope è letto prima da `ro_dir` e poi da `rw_dir`, l'ultimo che la definisce vince.
 
 Quest'ultima proposta tornerebbe utile anche per il caso 1 - nuova variabile.
 
