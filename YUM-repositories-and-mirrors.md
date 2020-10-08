@@ -48,14 +48,6 @@ enablegroups=1
 enabled=1
 http_caching=none
 
-[nethesis-upgrades]
-name=Nethesis - upgrades
-baseurl=http://packages.nethesis.it/nethserver/enterprise/\$releasever/nethesis-upgrades/\$basearch
-gpgcheck=0
-enablegroups=1
-enabled=1
-http_caching=none
-
 [nethesis-testing]
 name=Nethesis - testing
 baseurl=http://packages.nethesis.it/nethserver/enterprise/\$releasever/nethesis-testing/\$basearch
