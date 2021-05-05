@@ -5,7 +5,6 @@ The following is a list of desired skill which a new junior developer should hav
 
 * Team working
 * Open Source philosophy (or even exiting contributions to an open source project)
-* Basic knowledge of Scrum method (https://www.scrum.org/resources/what-is-scrum)
 
 ## Tools
 
@@ -13,11 +12,11 @@ The following is a list of desired skill which a new junior developer should hav
 * Github workflow (https://guides.github.com/introduction/flow/)
 * Issue tracking
 
-## Languages
+## Languages and platforms
 
+* Web technologies: backend and frontend development basics
 * JavaScript (or NodeJS), with at least one JavaScript framework
-* At least one other procedural language (Perl, Python, Java, etc)
-* Regular expressions
+* At least one other procedural language (Perl, Python, Java, Go, etc)
 
 ## System
 
