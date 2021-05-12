@@ -1,10 +1,10 @@
-The following is a list of desired skill which a new junior developer should have.
+The following is a list of desired skills which a new junior developer should have.
 
 
 ## Non-technical
 
 * Team working
-* Open Source philosophy (or even exiting contributions to an open source project)
+* Open Source philosophy (or even existing contributions to an open source project)
 
 ## Tools
 
@@ -31,4 +31,4 @@ The following is a list of desired skill which a new junior developer should hav
 
 * Testing (Unit testing and possibly https://en.wikipedia.org/wiki/A/B_testing)
 * Web performance optimization
-* Software packaging (Eg. RPM, APT) 
+* Software packaging (e.g. RPM, APT) 
