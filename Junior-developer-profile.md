@@ -14,7 +14,7 @@ The following is a list of desired skills which a new junior developer should ha
 
 ## Languages and platforms
 
-* Web technologies: backend and frontend development basics
+* Web technologies: backend (REST API, database) and frontend development basics (UI, UIX)
 * JavaScript (or NodeJS), with at least one JavaScript framework
 * At least one other procedural language (Perl, Python, Java, Go, etc)
 
@@ -31,4 +31,5 @@ The following is a list of desired skills which a new junior developer should ha
 
 * Testing (Unit testing and possibly https://en.wikipedia.org/wiki/A/B_testing)
 * Web performance optimization
-* Software packaging (e.g. RPM, APT) 
+* Software packaging (e.g. RPM, APT)
+* Application deployment
