@@ -4,7 +4,7 @@ The following is a list of desired skills which a new junior developer should ha
 ## Non-technical
 
 * Team working
-* Open Source philosophy (or even existing contributions to an open source project)
+* Open Source philosophy (or even existing contributions to an Open Source project)
 
 ## Tools
 
