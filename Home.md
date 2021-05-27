@@ -15,7 +15,7 @@
 
 ## Recruiting
 
-* [Junior developer profile](Junior-developer-profile)
+* [Developer profile](developer-profile)
 * [Newbie tutorial](Newbie-tutorial)
 
 ## Infrastructure
