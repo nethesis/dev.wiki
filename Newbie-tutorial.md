@@ -131,7 +131,7 @@ Align local branch to a the upstream one:
 # Things to know
 
 * [Regular expressions in PERL](https://it.wikibooks.org/wiki/Perl/Espressioni_regolari)
-* [NethServer - Actions and events](http://docs.nethserver.org/projects/nethserver-devel/en/v7/events.html)
+* [NethServer 7 - Actions and events](http://docs.nethserver.org/projects/nethserver-devel/en/v7/events.html)
 * [ProstgreSQL](https://www.postgresql.org/docs/9.4/static/tutorial-install.html)
 * [MySQL](https://dev.mysql.com/doc/refman/5.7/en/introduction.html)
 * [Networking: Gateway, DNS, Netmask ](https://migliorsoftware.wordpress.com/2015/04/24/indirizzo-ip-subnet-mask-gateway-cosa-sono/)
